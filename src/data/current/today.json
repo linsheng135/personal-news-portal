@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T21:00:28.334Z",
+    "generated_at": "2026-12-02T05:34:23.654Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,75 @@
   },
   "data": [
     {
-      "id": "arxiv_1796072415771",
+      "id": "arxiv_1796189650571",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T15:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Building the next cognitive network》的主要内容是：For decades, classical binary computing has formed the foundation of modern digital technology。This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management。But today’s workloads are far more ambiguous and probabilisti。（来源：arXiv.org）",
+      "summarized_at": "2026-12-02T05:34:14.747Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796189650571",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap...",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T13:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Securing the enterprise with AI detection and response》的主要内容是：A sales manager asks an AI agent to prepare a customer briefing。It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results。The results look credible, but no one can explain which files, identities, ap。（来源：arXiv.org）",
+      "summarized_at": "2026-12-02T05:34:14.750Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796189650571",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
+      "summarized_at": "2026-12-02T05:34:16.964Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796189650571",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in ...",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T10:25:16.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Anthropic’s bombshell cryptography breakthrough is kind of fine, actually》的主要内容是：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers。The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in。（来源：arXiv.org）",
+      "summarized_at": "2026-12-02T05:34:16.970Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796189650571",
       "title": "AI has helped crack the No. 1 problem in math. What now?",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres...",
       "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
@@ -25,86 +93,18 @@
         "academic"
       ],
       "ai_summary": "《AI has helped crack the No. 1 problem in math. What now?》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres。（来源：arXiv.org）",
-      "summarized_at": "2026-11-30T21:00:19.519Z",
+      "summarized_at": "2026-12-02T05:34:19.182Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796072415771",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far...",
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-11-30T16:40:30.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Here’s what you need to know about AI’s potential threat to encryption》的主要内容是：MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next。You can read more from the series here。A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far。（来源：arXiv.org）",
-      "summarized_at": "2026-11-30T21:00:19.518Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796072415771",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing...",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-11-30T13:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Greater Zurich: A frontier lab for physical AI》的主要内容是：Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf。Their bet is giving robots a sense of touch。A robot can recognize a drinking glass in a split second, but knowing。（来源：arXiv.org）",
-      "summarized_at": "2026-11-30T21:00:21.710Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796072415771",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. I...",
-      "url": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-11-30T10:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《AI learns from us. How can we learn from AI?》的主要内容是：“Is data failing us。” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science。The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US。（来源：arXiv.org）",
-      "summarized_at": "2026-11-30T21:00:21.707Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796072415771",
-      "title": "AI is straining America’s open records systems",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1...",
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-11-25T10:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《AI is straining America’s open records systems》的主要内容是：In Panton, Vermont, population 660, town clerk Kyle Rowe did it all。He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer。During morning office hours at the town hall—a wood-frame structure built as a church in 1。（来源：arXiv.org）",
-      "summarized_at": "2026-11-30T21:00:23.898Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796072418041_0",
+      "id": "github_1796189652399_0",
       "title": "apache / airflow",
       "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
       "url": "https://github.com/apache/airflow",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-11-30T21:00:18.041Z",
-      "likes": 47764,
+      "published_at": "2026-12-02T05:34:12.399Z",
+      "likes": 47795,
       "tags": [
         "github",
         "open-source",
@@ -112,18 +112,18 @@
         "python"
       ],
       "ai_summary": "《apache / airflow》的主要内容是：Apache Airflow - A platform to programmatically author, schedule, and monitor workflows。（来源：GitHub Trending）",
-      "summarized_at": "2026-11-30T21:00:23.901Z",
+      "summarized_at": "2026-12-02T05:34:19.192Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796072418042_1",
+      "id": "github_1796189652400_1",
       "title": "sveltejs / svelte",
       "summary": "web development for the rest of us",
       "url": "https://github.com/sveltejs/svelte",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-11-30T21:00:18.042Z",
-      "likes": 90034,
+      "published_at": "2026-12-02T05:34:12.400Z",
+      "likes": 90115,
       "tags": [
         "github",
         "open-source",
@@ -131,18 +131,18 @@
         "javascript"
       ],
       "ai_summary": "《sveltejs / svelte》的主要内容是：web development for the rest of us。（来源：GitHub Trending）",
-      "summarized_at": "2026-11-30T21:00:26.096Z",
+      "summarized_at": "2026-12-02T05:34:21.405Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796072418043_2",
+      "id": "github_1796189652400_2",
       "title": "pola-rs / polars",
       "summary": "Extremely fast Query Engine for DataFrames, written in Rust",
       "url": "https://github.com/pola-rs/polars",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-11-30T21:00:18.043Z",
-      "likes": 40604,
+      "published_at": "2026-12-02T05:34:12.400Z",
+      "likes": 40637,
       "tags": [
         "github",
         "open-source",
@@ -150,18 +150,18 @@
         "rust"
       ],
       "ai_summary": "《pola-rs / polars》的主要内容是：Extremely fast Query Engine for DataFrames, written in Rust。（来源：GitHub Trending）",
-      "summarized_at": "2026-11-30T21:00:26.088Z",
+      "summarized_at": "2026-12-02T05:34:21.431Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796072418043_3",
+      "id": "github_1796189652401_3",
       "title": "nats-io / nats-server",
       "summary": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
       "url": "https://github.com/nats-io/nats-server",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-11-30T21:00:18.043Z",
-      "likes": 21249,
+      "published_at": "2026-12-02T05:34:12.401Z",
+      "likes": 21270,
       "tags": [
         "github",
         "open-source",
@@ -169,18 +169,18 @@
         "go"
       ],
       "ai_summary": "《nats-io / nats-server》的主要内容是：High-Performance server for NATS。io, the cloud and edge native messaging system。（来源：GitHub Trending）",
-      "summarized_at": "2026-11-30T21:00:28.334Z",
+      "summarized_at": "2026-12-02T05:34:23.646Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796072418044_4",
+      "id": "github_1796189652401_4",
       "title": "OWASP / wstg",
       "summary": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
       "url": "https://github.com/OWASP/wstg",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-11-30T21:00:18.044Z",
-      "likes": 10532,
+      "published_at": "2026-12-02T05:34:12.401Z",
+      "likes": 10554,
       "tags": [
         "github",
         "open-source",
@@ -188,7 +188,7 @@
         "css"
       ],
       "ai_summary": "《OWASP / wstg》的主要内容是：The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services。（来源：GitHub Trending）",
-      "summarized_at": "2026-11-30T21:00:28.284Z",
+      "summarized_at": "2026-12-02T05:34:23.654Z",
       "summary_status": "success"
     }
   ]
