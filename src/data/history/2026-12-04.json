@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-04T16:44:47.713Z",
+    "date": "2026-12-04",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796402674177",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
+      "summarized_at": "2026-12-04T16:44:43.215Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796402676219_0",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-04T16:44:36.219Z",
+      "likes": 31203,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:43.189Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796402676220_1",
+      "title": "poteto / hiring-without-whiteboards",
+      "summary": "⭐️ Companies that don't have a broken hiring process",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 53870,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "javascript"
+      ],
+      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:45.434Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796402676220_2",
+      "title": "nlohmann / json",
+      "summary": "JSON for Modern C++",
+      "url": "https://github.com/nlohmann/json",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 51100,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《nlohmann / json》的主要内容是：JSON for Modern C++。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:45.422Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796402676220_3",
+      "title": "f / prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 179264,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "mdx"
+      ],
+      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:47.712Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796402676220_4",
+      "title": "GrapesJS / grapesjs",
+      "summary": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
+      "url": "https://github.com/GrapesJS/grapesjs",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 26490,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《GrapesJS / grapesjs》的主要内容是：Free and Open source Web Builder Framework。Next generation tool for building templates without coding。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:47.647Z",
+      "summary_status": "success"
+    }
+  ]
+}

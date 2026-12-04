@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T10:01:51.172Z",
+    "generated_at": "2026-12-04T16:44:47.712Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,41 @@
   },
   "data": [
     {
-      "id": "arxiv_1796292090670",
+      "id": "arxiv_1796402674177",
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ...",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Rethinking governance for AI at scale》的主要内容是：The golden rule of good design is: The most sophisticated solutions are almost invisible。A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage。A thoughtfully designed machine displays operational controls where users intuitively expect to。（来源：arXiv.org）",
+      "summarized_at": "2026-12-04T16:44:38.661Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796402674177",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Building for two complementary modes of AI work》的主要内容是：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome。With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an。（来源：arXiv.org）",
+      "summarized_at": "2026-12-04T16:44:38.745Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796402674177",
       "title": "Building the next cognitive network",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
@@ -25,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Building the next cognitive network》的主要内容是：For decades, classical binary computing has formed the foundation of modern digital technology。This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management。But today’s workloads are far more ambiguous and probabilisti。（来源：arXiv.org）",
-      "summarized_at": "2026-12-03T10:01:42.287Z",
+      "summarized_at": "2026-12-04T16:44:40.955Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796292090670",
+      "id": "arxiv_1796402674177",
       "title": "Securing the enterprise with AI detection and response",
       "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap...",
       "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
@@ -42,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Securing the enterprise with AI detection and response》的主要内容是：A sales manager asks an AI agent to prepare a customer briefing。It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results。The results look credible, but no one can explain which files, identities, ap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-03T10:01:42.286Z",
+      "summarized_at": "2026-12-04T16:44:40.967Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796292090670",
+      "id": "arxiv_1796402674177",
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
       "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
@@ -59,136 +93,102 @@
         "academic"
       ],
       "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
-      "summarized_at": "2026-12-03T10:01:44.506Z",
+      "summarized_at": "2026-12-04T16:44:43.215Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796292090670",
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in ...",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-01T10:25:16.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Anthropic’s bombshell cryptography breakthrough is kind of fine, actually》的主要内容是：Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers。The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in。（来源：arXiv.org）",
-      "summarized_at": "2026-12-03T10:01:44.513Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796292090670",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres...",
-      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-11-30T18:19:07.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《AI has helped crack the No. 1 problem in math. What now?》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most pres。（来源：arXiv.org）",
-      "summarized_at": "2026-12-03T10:01:46.725Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796292092710_0",
-      "title": "apache / airflow",
-      "summary": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
-      "url": "https://github.com/apache/airflow",
+      "id": "github_1796402676219_0",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-03T10:01:32.710Z",
-      "likes": 47824,
+      "published_at": "2026-12-04T16:44:36.219Z",
+      "likes": 31203,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "typescript"
       ],
-      "ai_summary": "《apache / airflow》的主要内容是：Apache Airflow - A platform to programmatically author, schedule, and monitor workflows。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-03T10:01:46.729Z",
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:43.189Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796292092712_1",
-      "title": "sveltejs / svelte",
-      "summary": "web development for the rest of us",
-      "url": "https://github.com/sveltejs/svelte",
+      "id": "github_1796402676220_1",
+      "title": "poteto / hiring-without-whiteboards",
+      "summary": "⭐️ Companies that don't have a broken hiring process",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-03T10:01:32.712Z",
-      "likes": 90174,
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 53870,
       "tags": [
         "github",
         "open-source",
         "trending",
         "javascript"
       ],
-      "ai_summary": "《sveltejs / svelte》的主要内容是：web development for the rest of us。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-03T10:01:48.950Z",
+      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:45.434Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796292092712_2",
-      "title": "pola-rs / polars",
-      "summary": "Extremely fast Query Engine for DataFrames, written in Rust",
-      "url": "https://github.com/pola-rs/polars",
+      "id": "github_1796402676220_2",
+      "title": "nlohmann / json",
+      "summary": "JSON for Modern C++",
+      "url": "https://github.com/nlohmann/json",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-03T10:01:32.712Z",
-      "likes": 40680,
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 51100,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "rust"
+        "c++"
       ],
-      "ai_summary": "《pola-rs / polars》的主要内容是：Extremely fast Query Engine for DataFrames, written in Rust。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-03T10:01:48.948Z",
+      "ai_summary": "《nlohmann / json》的主要内容是：JSON for Modern C++。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:45.422Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796292092713_3",
-      "title": "nats-io / nats-server",
-      "summary": "High-Performance server for NATS.io, the cloud and edge native messaging system.",
-      "url": "https://github.com/nats-io/nats-server",
+      "id": "github_1796402676220_3",
+      "title": "f / prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-03T10:01:32.713Z",
-      "likes": 21301,
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 179264,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "go"
+        "mdx"
       ],
-      "ai_summary": "《nats-io / nats-server》的主要内容是：High-Performance server for NATS。io, the cloud and edge native messaging system。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-03T10:01:51.167Z",
+      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:47.712Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796292092714_4",
-      "title": "OWASP / wstg",
-      "summary": "The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.",
-      "url": "https://github.com/OWASP/wstg",
+      "id": "github_1796402676220_4",
+      "title": "GrapesJS / grapesjs",
+      "summary": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
+      "url": "https://github.com/GrapesJS/grapesjs",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-03T10:01:32.714Z",
-      "likes": 10578,
+      "published_at": "2026-12-04T16:44:36.220Z",
+      "likes": 26490,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "css"
+        "typescript"
       ],
-      "ai_summary": "《OWASP / wstg》的主要内容是：The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-03T10:01:51.171Z",
+      "ai_summary": "《GrapesJS / grapesjs》的主要内容是：Free and Open source Web Builder Framework。Next generation tool for building templates without coding。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-04T16:44:47.647Z",
       "summary_status": "success"
     }
   ]
