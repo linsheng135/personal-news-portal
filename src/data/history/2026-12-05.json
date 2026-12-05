@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-05T16:55:42.406Z",
+    "date": "2026-12-05",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796489729630",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
+      "summarized_at": "2026-12-05T16:55:37.983Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796489731532_0",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-05T16:55:31.532Z",
+      "likes": 31759,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:37.977Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796489731533_1",
+      "title": "reflex-dev / reflex",
+      "summary": "🕸️ Web apps in pure Python 🐍",
+      "url": "https://github.com/reflex-dev/reflex",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-05T16:55:31.533Z",
+      "likes": 29071,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《reflex-dev / reflex》的主要内容是：🕸️ Web apps in pure Python 🐍。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:40.192Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796489731534_2",
+      "title": "open-quantum-safe / liboqs",
+      "summary": "C library for prototyping and experimenting with quantum-resistant cryptography",
+      "url": "https://github.com/open-quantum-safe/liboqs",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-05T16:55:31.534Z",
+      "likes": 3184,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c"
+      ],
+      "ai_summary": "《open-quantum-safe / liboqs》的主要内容是：C library for prototyping and experimenting with quantum-resistant cryptography。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:40.185Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796489731535_3",
+      "title": "helix-editor / helix",
+      "summary": "A post-modern modal text editor.",
+      "url": "https://github.com/helix-editor/helix",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-05T16:55:31.535Z",
+      "likes": 47279,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "rust"
+      ],
+      "ai_summary": "《helix-editor / helix》的主要内容是：A post-modern modal text editor。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:42.405Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796489731535_4",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-05T16:55:31.535Z",
+      "likes": 51563,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:42.393Z",
+      "summary_status": "success"
+    }
+  ]
+}

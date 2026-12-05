@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T16:44:47.712Z",
+    "generated_at": "2026-12-05T16:55:42.406Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1796402674177",
+      "id": "arxiv_1796489729630",
       "title": "Rethinking governance for AI at scale",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ...",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《Rethinking governance for AI at scale》的主要内容是：The golden rule of good design is: The most sophisticated solutions are almost invisible。A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage。A thoughtfully designed machine displays operational controls where users intuitively expect to。（来源：arXiv.org）",
-      "summarized_at": "2026-12-04T16:44:38.661Z",
+      "summarized_at": "2026-12-05T16:55:33.517Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796402674177",
+      "id": "arxiv_1796489729630",
       "title": "Building for two complementary modes of AI work",
       "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Building for two complementary modes of AI work》的主要内容是：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome。With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an。（来源：arXiv.org）",
-      "summarized_at": "2026-12-04T16:44:38.745Z",
+      "summarized_at": "2026-12-05T16:55:33.561Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796402674177",
+      "id": "arxiv_1796489729630",
       "title": "Building the next cognitive network",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Building the next cognitive network》的主要内容是：For decades, classical binary computing has formed the foundation of modern digital technology。This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management。But today’s workloads are far more ambiguous and probabilisti。（来源：arXiv.org）",
-      "summarized_at": "2026-12-04T16:44:40.955Z",
+      "summarized_at": "2026-12-05T16:55:35.772Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796402674177",
+      "id": "arxiv_1796489729630",
       "title": "Securing the enterprise with AI detection and response",
       "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap...",
       "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Securing the enterprise with AI detection and response》的主要内容是：A sales manager asks an AI agent to prepare a customer briefing。It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results。The results look credible, but no one can explain which files, identities, ap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-04T16:44:40.967Z",
+      "summarized_at": "2026-12-05T16:55:35.766Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796402674177",
+      "id": "arxiv_1796489729630",
       "title": "Raising the stakes for enterprise networks with AI modernization",
       "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
       "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
@@ -93,18 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
-      "summarized_at": "2026-12-04T16:44:43.215Z",
+      "summarized_at": "2026-12-05T16:55:37.983Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796402676219_0",
+      "id": "github_1796489731532_0",
       "title": "Infisical / infisical",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-04T16:44:36.219Z",
-      "likes": 31203,
+      "published_at": "2026-12-05T16:55:31.532Z",
+      "likes": 31759,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +112,82 @@
         "typescript"
       ],
       "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-04T16:44:43.189Z",
+      "summarized_at": "2026-12-05T16:55:37.977Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796402676220_1",
-      "title": "poteto / hiring-without-whiteboards",
-      "summary": "⭐️ Companies that don't have a broken hiring process",
-      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "id": "github_1796489731533_1",
+      "title": "reflex-dev / reflex",
+      "summary": "🕸️ Web apps in pure Python 🐍",
+      "url": "https://github.com/reflex-dev/reflex",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-04T16:44:36.220Z",
-      "likes": 53870,
+      "published_at": "2026-12-05T16:55:31.533Z",
+      "likes": 29071,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "javascript"
+        "python"
       ],
-      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-04T16:44:45.434Z",
+      "ai_summary": "《reflex-dev / reflex》的主要内容是：🕸️ Web apps in pure Python 🐍。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:40.192Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796402676220_2",
-      "title": "nlohmann / json",
-      "summary": "JSON for Modern C++",
-      "url": "https://github.com/nlohmann/json",
+      "id": "github_1796489731534_2",
+      "title": "open-quantum-safe / liboqs",
+      "summary": "C library for prototyping and experimenting with quantum-resistant cryptography",
+      "url": "https://github.com/open-quantum-safe/liboqs",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-04T16:44:36.220Z",
-      "likes": 51100,
+      "published_at": "2026-12-05T16:55:31.534Z",
+      "likes": 3184,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c++"
+        "c"
       ],
-      "ai_summary": "《nlohmann / json》的主要内容是：JSON for Modern C++。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-04T16:44:45.422Z",
+      "ai_summary": "《open-quantum-safe / liboqs》的主要内容是：C library for prototyping and experimenting with quantum-resistant cryptography。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:40.185Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796402676220_3",
-      "title": "f / prompts.chat",
-      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
+      "id": "github_1796489731535_3",
+      "title": "helix-editor / helix",
+      "summary": "A post-modern modal text editor.",
+      "url": "https://github.com/helix-editor/helix",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-04T16:44:36.220Z",
-      "likes": 179264,
+      "published_at": "2026-12-05T16:55:31.535Z",
+      "likes": 47279,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "mdx"
+        "rust"
       ],
-      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-04T16:44:47.712Z",
+      "ai_summary": "《helix-editor / helix》的主要内容是：A post-modern modal text editor。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:42.405Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796402676220_4",
-      "title": "GrapesJS / grapesjs",
-      "summary": "Free and Open source Web Builder Framework. Next generation tool for building templates without coding",
-      "url": "https://github.com/GrapesJS/grapesjs",
+      "id": "github_1796489731535_4",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-04T16:44:36.220Z",
-      "likes": 26490,
+      "published_at": "2026-12-05T16:55:31.535Z",
+      "likes": 51563,
       "tags": [
         "github",
         "open-source",
-        "trending",
-        "typescript"
+        "trending"
       ],
-      "ai_summary": "《GrapesJS / grapesjs》的主要内容是：Free and Open source Web Builder Framework。Next generation tool for building templates without coding。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-04T16:44:47.647Z",
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-05T16:55:42.393Z",
       "summary_status": "success"
     }
   ]
