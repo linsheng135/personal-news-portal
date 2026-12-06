@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-06T16:55:24.439Z",
+    "date": "2026-12-06",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796576111872",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
+      "summarized_at": "2026-12-06T16:55:19.955Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796576113458_0",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-06T16:55:13.458Z",
+      "likes": 32405,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-06T16:55:19.954Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796576113459_1",
+      "title": "cipher387 / osint_stuff_tool_collection",
+      "summary": "A collection of several hundred online tools for OSINT",
+      "url": "https://github.com/cipher387/osint_stuff_tool_collection",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-06T16:55:13.459Z",
+      "likes": 9464,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《cipher387 / osint_stuff_tool_collection》的主要内容是：A collection of several hundred online tools for OSINT。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-06T16:55:22.192Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796576113459_2",
+      "title": "GopeedLab / gopeed",
+      "summary": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "url": "https://github.com/GopeedLab/gopeed",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-06T16:55:13.459Z",
+      "likes": 29008,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《GopeedLab / gopeed》的主要内容是：A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k。Cross-platform, built with Golang and Flutter。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-06T16:55:22.198Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796576113460_3",
+      "title": "tiann / KernelSU",
+      "summary": "A Kernel based root solution for Android",
+      "url": "https://github.com/tiann/KernelSU",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-06T16:55:13.460Z",
+      "likes": 21483,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "kotlin"
+      ],
+      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-06T16:55:24.437Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796576113461_4",
+      "title": "jaegertracing / jaeger",
+      "summary": "CNCF Jaeger, a Distributed Tracing Platform",
+      "url": "https://github.com/jaegertracing/jaeger",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-06T16:55:13.461Z",
+      "likes": 23487,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《jaegertracing / jaeger》的主要内容是：CNCF Jaeger, a Distributed Tracing Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-06T16:55:24.438Z",
+      "summary_status": "success"
+    }
+  ]
+}
