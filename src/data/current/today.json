@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T16:55:24.438Z",
+    "generated_at": "2026-12-07T21:34:37.927Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,41 @@
   },
   "data": [
     {
-      "id": "arxiv_1796576111872",
+      "id": "arxiv_1796679266183",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T18:28:21.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
+      "summarized_at": "2026-12-07T21:34:29.192Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796679266183",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T11:21:08.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《OpenAI’s chief scientist: “We must establish a stopping point”》的主要内容是：Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before。“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday。“I’m worried that unchecked development could lead to system。（来源：arXiv.org）",
+      "summarized_at": "2026-12-07T21:34:29.190Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796679266183",
       "title": "Rethinking governance for AI at scale",
       "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ...",
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
@@ -25,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Rethinking governance for AI at scale》的主要内容是：The golden rule of good design is: The most sophisticated solutions are almost invisible。A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage。A thoughtfully designed machine displays operational controls where users intuitively expect to。（来源：arXiv.org）",
-      "summarized_at": "2026-12-06T16:55:15.473Z",
+      "summarized_at": "2026-12-07T21:34:31.377Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796576111872",
+      "id": "arxiv_1796679266183",
       "title": "Building for two complementary modes of AI work",
       "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
       "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
@@ -42,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Building for two complementary modes of AI work》的主要内容是：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome。With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an。（来源：arXiv.org）",
-      "summarized_at": "2026-12-06T16:55:15.478Z",
+      "summarized_at": "2026-12-07T21:34:31.377Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796576111872",
+      "id": "arxiv_1796679266183",
       "title": "Building the next cognitive network",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
       "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
@@ -59,52 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Building the next cognitive network》的主要内容是：For decades, classical binary computing has formed the foundation of modern digital technology。This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management。But today’s workloads are far more ambiguous and probabilisti。（来源：arXiv.org）",
-      "summarized_at": "2026-12-06T16:55:17.716Z",
+      "summarized_at": "2026-12-07T21:34:33.559Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796576111872",
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap...",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-01T13:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Securing the enterprise with AI detection and response》的主要内容是：A sales manager asks an AI agent to prepare a customer briefing。It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results。The results look credible, but no one can explain which files, identities, ap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-06T16:55:17.716Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796576111872",
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t...",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-01T12:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Raising the stakes for enterprise networks with AI modernization》的主要内容是：Enterprise networks are under severe strain。As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network。Now, agentic AI is adding to the load。（来源：arXiv.org）",
-      "summarized_at": "2026-12-06T16:55:19.955Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796576113458_0",
+      "id": "github_1796679267823_0",
       "title": "Infisical / infisical",
       "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "url": "https://github.com/Infisical/infisical",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-06T16:55:13.458Z",
-      "likes": 32405,
+      "published_at": "2026-12-07T21:34:27.823Z",
+      "likes": 33028,
       "tags": [
         "github",
         "open-source",
@@ -112,82 +112,82 @@
         "typescript"
       ],
       "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-06T16:55:19.954Z",
+      "summarized_at": "2026-12-07T21:34:33.561Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796576113459_1",
-      "title": "cipher387 / osint_stuff_tool_collection",
-      "summary": "A collection of several hundred online tools for OSINT",
-      "url": "https://github.com/cipher387/osint_stuff_tool_collection",
+      "id": "github_1796679267823_1",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-06T16:55:13.459Z",
-      "likes": 9464,
+      "published_at": "2026-12-07T21:34:27.823Z",
+      "likes": 54113,
       "tags": [
         "github",
         "open-source",
         "trending"
       ],
-      "ai_summary": "《cipher387 / osint_stuff_tool_collection》的主要内容是：A collection of several hundred online tools for OSINT。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-06T16:55:22.192Z",
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:35.740Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796576113459_2",
-      "title": "GopeedLab / gopeed",
-      "summary": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
-      "url": "https://github.com/GopeedLab/gopeed",
+      "id": "github_1796679267824_2",
+      "title": "avelino / awesome-go",
+      "summary": "A curated list of awesome Go frameworks, libraries and software",
+      "url": "https://github.com/avelino/awesome-go",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-06T16:55:13.459Z",
-      "likes": 29008,
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 198159,
       "tags": [
         "github",
         "open-source",
         "trending",
         "go"
       ],
-      "ai_summary": "《GopeedLab / gopeed》的主要内容是：A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k。Cross-platform, built with Golang and Flutter。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-06T16:55:22.198Z",
+      "ai_summary": "《avelino / awesome-go》的主要内容是：A curated list of awesome Go frameworks, libraries and software。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:35.740Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796576113460_3",
-      "title": "tiann / KernelSU",
-      "summary": "A Kernel based root solution for Android",
-      "url": "https://github.com/tiann/KernelSU",
+      "id": "github_1796679267824_3",
+      "title": "k3s-io / k3s",
+      "summary": "Lightweight Kubernetes",
+      "url": "https://github.com/k3s-io/k3s",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-06T16:55:13.460Z",
-      "likes": 21483,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "kotlin"
-      ],
-      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-06T16:55:24.437Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796576113461_4",
-      "title": "jaegertracing / jaeger",
-      "summary": "CNCF Jaeger, a Distributed Tracing Platform",
-      "url": "https://github.com/jaegertracing/jaeger",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-06T16:55:13.461Z",
-      "likes": 23487,
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 34711,
       "tags": [
         "github",
         "open-source",
         "trending",
         "go"
       ],
-      "ai_summary": "《jaegertracing / jaeger》的主要内容是：CNCF Jaeger, a Distributed Tracing Platform。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-06T16:55:24.438Z",
+      "ai_summary": "《k3s-io / k3s》的主要内容是：Lightweight Kubernetes。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:37.923Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267824_4",
+      "title": "jellyfin / jellyfin",
+      "summary": "The Free Software Media System - Server Backend & API",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 60249,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c#"
+      ],
+      "ai_summary": "《jellyfin / jellyfin》的主要内容是：The Free Software Media System - Server Backend & API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:37.926Z",
       "summary_status": "success"
     }
   ]

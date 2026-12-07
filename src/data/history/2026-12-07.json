@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-07T21:34:37.927Z",
+    "date": "2026-12-07",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796679266183",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti...",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-01T15:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Building the next cognitive network》的主要内容是：For decades, classical binary computing has formed the foundation of modern digital technology。This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management。But today’s workloads are far more ambiguous and probabilisti。（来源：arXiv.org）",
+      "summarized_at": "2026-12-07T21:34:33.559Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267823_0",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.823Z",
+      "likes": 33028,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:33.561Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267823_1",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.823Z",
+      "likes": 54113,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:35.740Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267824_2",
+      "title": "avelino / awesome-go",
+      "summary": "A curated list of awesome Go frameworks, libraries and software",
+      "url": "https://github.com/avelino/awesome-go",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 198159,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《avelino / awesome-go》的主要内容是：A curated list of awesome Go frameworks, libraries and software。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:35.740Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267824_3",
+      "title": "k3s-io / k3s",
+      "summary": "Lightweight Kubernetes",
+      "url": "https://github.com/k3s-io/k3s",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 34711,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《k3s-io / k3s》的主要内容是：Lightweight Kubernetes。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:37.923Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796679267824_4",
+      "title": "jellyfin / jellyfin",
+      "summary": "The Free Software Media System - Server Backend & API",
+      "url": "https://github.com/jellyfin/jellyfin",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-07T21:34:27.824Z",
+      "likes": 60249,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c#"
+      ],
+      "ai_summary": "《jellyfin / jellyfin》的主要内容是：The Free Software Media System - Server Backend & API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-07T21:34:37.926Z",
+      "summary_status": "success"
+    }
+  ]
+}
