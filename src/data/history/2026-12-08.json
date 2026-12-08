@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-08T20:08:42.300Z",
+    "date": "2026-12-08",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796760509419",
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-03T14:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Building for two complementary modes of AI work》的主要内容是：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome。With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an。（来源：arXiv.org）",
+      "summarized_at": "2026-12-08T20:08:37.836Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796760511977_0",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-08T20:08:31.977Z",
+      "likes": 55108,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-08T20:08:37.845Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796760511977_1",
+      "title": "Infisical / infisical",
+      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-08T20:08:31.977Z",
+      "likes": 33344,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-08T20:08:40.040Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796760511978_2",
+      "title": "avelino / awesome-go",
+      "summary": "A curated list of awesome Go frameworks, libraries and software",
+      "url": "https://github.com/avelino/awesome-go",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-08T20:08:31.978Z",
+      "likes": 198446,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《avelino / awesome-go》的主要内容是：A curated list of awesome Go frameworks, libraries and software。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-08T20:08:40.037Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796760511978_3",
+      "title": "bitwarden / server",
+      "summary": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+      "url": "https://github.com/bitwarden/server",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-08T20:08:31.978Z",
+      "likes": 20812,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c#"
+      ],
+      "ai_summary": "《bitwarden / server》的主要内容是：Bitwarden infrastructure/backend (API, database, Docker, etc)。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-08T20:08:42.248Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796760511978_4",
+      "title": "apache / superset",
+      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-08T20:08:31.978Z",
+      "likes": 75844,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-08T20:08:42.299Z",
+      "summary_status": "success"
+    }
+  ]
+}
