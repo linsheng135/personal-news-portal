@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08T20:08:42.299Z",
+    "generated_at": "2026-12-09T23:14:31.940Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,41 @@
   },
   "data": [
     {
-      "id": "arxiv_1796760509419",
+      "id": "arxiv_1796858059185",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-09T14:54:05.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
+      "summarized_at": "2026-12-09T23:14:22.942Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796858059185",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-09T14:22:13.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
+      "summarized_at": "2026-12-09T23:14:22.950Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1796858059185",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -25,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-08T20:08:33.440Z",
+      "summarized_at": "2026-12-09T23:14:25.194Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796760509419",
+      "id": "arxiv_1796858059185",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -42,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-08T20:08:33.434Z",
+      "summarized_at": "2026-12-09T23:14:25.200Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796760509419",
+      "id": "arxiv_1796858059185",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
@@ -59,135 +93,102 @@
         "academic"
       ],
       "ai_summary": "《OpenAI’s chief scientist: “We must establish a stopping point”》的主要内容是：Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before。“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday。“I’m worried that unchecked development could lead to system。（来源：arXiv.org）",
-      "summarized_at": "2026-12-08T20:08:35.636Z",
+      "summarized_at": "2026-12-09T23:14:27.448Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796760509419",
-      "title": "Rethinking governance for AI at scale",
-      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to ...",
-      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-03T14:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Rethinking governance for AI at scale》的主要内容是：The golden rule of good design is: The most sophisticated solutions are almost invisible。A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage。A thoughtfully designed machine displays operational controls where users intuitively expect to。（来源：arXiv.org）",
-      "summarized_at": "2026-12-08T20:08:35.641Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "arxiv_1796760509419",
-      "title": "Building for two complementary modes of AI work",
-      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an...",
-      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-03T14:00:00.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Building for two complementary modes of AI work》的主要内容是：To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome。With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an。（来源：arXiv.org）",
-      "summarized_at": "2026-12-08T20:08:37.836Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796760511977_0",
-      "title": "lukasz-madon / awesome-remote-job",
-      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "id": "github_1796858060963_0",
+      "title": "slint-ui / slint",
+      "summary": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "url": "https://github.com/slint-ui/slint",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-08T20:08:31.977Z",
-      "likes": 55108,
-      "tags": [
-        "github",
-        "open-source",
-        "trending"
-      ],
-      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-08T20:08:37.845Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796760511977_1",
-      "title": "Infisical / infisical",
-      "summary": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "url": "https://github.com/Infisical/infisical",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-08T20:08:31.977Z",
-      "likes": 33344,
+      "published_at": "2026-12-09T23:14:20.963Z",
+      "likes": 24901,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "typescript"
+        "rust"
       ],
-      "ai_summary": "《Infisical / infisical》的主要内容是：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-08T20:08:40.040Z",
+      "ai_summary": "《slint-ui / slint》的主要内容是：Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-09T23:14:27.447Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796760511978_2",
-      "title": "avelino / awesome-go",
-      "summary": "A curated list of awesome Go frameworks, libraries and software",
-      "url": "https://github.com/avelino/awesome-go",
+      "id": "github_1796858060964_1",
+      "title": "NixOS / nixpkgs",
+      "summary": "Nix Packages collection & NixOS",
+      "url": "https://github.com/NixOS/nixpkgs",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-08T20:08:31.978Z",
-      "likes": 198446,
+      "published_at": "2026-12-09T23:14:20.964Z",
+      "likes": 27115,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "nix"
+      ],
+      "ai_summary": "《NixOS / nixpkgs》的主要内容是：Nix Packages collection & NixOS。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-09T23:14:29.693Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796858060965_2",
+      "title": "milvus-io / milvus",
+      "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
+      "url": "https://github.com/milvus-io/milvus",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-09T23:14:20.965Z",
+      "likes": 46844,
       "tags": [
         "github",
         "open-source",
         "trending",
         "go"
       ],
-      "ai_summary": "《avelino / awesome-go》的主要内容是：A curated list of awesome Go frameworks, libraries and software。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-08T20:08:40.037Z",
+      "ai_summary": "《milvus-io / milvus》的主要内容是：Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-09T23:14:29.694Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796760511978_3",
-      "title": "bitwarden / server",
-      "summary": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
-      "url": "https://github.com/bitwarden/server",
+      "id": "github_1796858060965_3",
+      "title": "actions / runner-images",
+      "summary": "GitHub Actions runner images",
+      "url": "https://github.com/actions/runner-images",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-08T20:08:31.978Z",
-      "likes": 20812,
+      "published_at": "2026-12-09T23:14:20.965Z",
+      "likes": 13646,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c#"
+        "powershell"
       ],
-      "ai_summary": "《bitwarden / server》的主要内容是：Bitwarden infrastructure/backend (API, database, Docker, etc)。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-08T20:08:42.248Z",
+      "ai_summary": "《actions / runner-images》的主要内容是：GitHub Actions runner images。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-09T23:14:31.937Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796760511978_4",
-      "title": "apache / superset",
-      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
-      "url": "https://github.com/apache/superset",
+      "id": "github_1796858060966_4",
+      "title": "recloudstream / cloudstream",
+      "summary": "Android app for streaming and downloading media.",
+      "url": "https://github.com/recloudstream/cloudstream",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-08T20:08:31.978Z",
-      "likes": 75844,
+      "published_at": "2026-12-09T23:14:20.966Z",
+      "likes": 11563,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "kotlin"
       ],
-      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-08T20:08:42.299Z",
+      "ai_summary": "《recloudstream / cloudstream》的主要内容是：Android app for streaming and downloading media。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-09T23:14:31.939Z",
       "summary_status": "success"
     }
   ]
