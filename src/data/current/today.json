@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-09T23:14:31.940Z",
+    "generated_at": "2026-12-11T01:18:48.087Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1796858059185",
+      "id": "arxiv_1796951915480",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-09T23:14:22.942Z",
+      "summarized_at": "2026-12-11T01:18:39.029Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796858059185",
+      "id": "arxiv_1796951915480",
       "title": "Fraud prevention as a catalyst for growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-09T23:14:22.950Z",
+      "summarized_at": "2026-12-11T01:18:39.023Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796858059185",
+      "id": "arxiv_1796951915480",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-09T23:14:25.194Z",
+      "summarized_at": "2026-12-11T01:18:41.270Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796858059185",
+      "id": "arxiv_1796951915480",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-09T23:14:25.200Z",
+      "summarized_at": "2026-12-11T01:18:41.269Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796858059185",
+      "id": "arxiv_1796951915480",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
       "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
@@ -93,18 +93,94 @@
         "academic"
       ],
       "ai_summary": "《OpenAI’s chief scientist: “We must establish a stopping point”》的主要内容是：Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before。“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday。“I’m worried that unchecked development could lead to system。（来源：arXiv.org）",
-      "summarized_at": "2026-12-09T23:14:27.448Z",
+      "summarized_at": "2026-12-11T01:18:43.511Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796858060963_0",
+      "id": "github_1796951917090_0",
+      "title": "f / prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.090Z",
+      "likes": 179793,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "mdx"
+      ],
+      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:43.546Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917092_1",
+      "title": "trufflesecurity / trufflehog",
+      "summary": "Find, verify, and analyze leaked credentials",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.092Z",
+      "likes": 30002,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:45.787Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917093_2",
+      "title": "hummingbot / hummingbot",
+      "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.093Z",
+      "likes": 21687,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《hummingbot / hummingbot》的主要内容是：Open source software that helps you create and deploy high-frequency crypto trading bots。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:45.783Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917094_3",
+      "title": "Z4nzu / hackingtool",
+      "summary": "ALL IN ONE Hacking Tool For Hackers",
+      "url": "https://github.com/Z4nzu/hackingtool",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.094Z",
+      "likes": 82566,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《Z4nzu / hackingtool》的主要内容是：ALL IN ONE Hacking Tool For Hackers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:48.026Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917094_4",
       "title": "slint-ui / slint",
       "summary": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
       "url": "https://github.com/slint-ui/slint",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-09T23:14:20.963Z",
-      "likes": 24901,
+      "published_at": "2026-12-11T01:18:37.094Z",
+      "likes": 24940,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +188,7 @@
         "rust"
       ],
       "ai_summary": "《slint-ui / slint》的主要内容是：Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-09T23:14:27.447Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796858060964_1",
-      "title": "NixOS / nixpkgs",
-      "summary": "Nix Packages collection & NixOS",
-      "url": "https://github.com/NixOS/nixpkgs",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-09T23:14:20.964Z",
-      "likes": 27115,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "nix"
-      ],
-      "ai_summary": "《NixOS / nixpkgs》的主要内容是：Nix Packages collection & NixOS。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-09T23:14:29.693Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796858060965_2",
-      "title": "milvus-io / milvus",
-      "summary": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
-      "url": "https://github.com/milvus-io/milvus",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-09T23:14:20.965Z",
-      "likes": 46844,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "go"
-      ],
-      "ai_summary": "《milvus-io / milvus》的主要内容是：Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-09T23:14:29.694Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796858060965_3",
-      "title": "actions / runner-images",
-      "summary": "GitHub Actions runner images",
-      "url": "https://github.com/actions/runner-images",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-09T23:14:20.965Z",
-      "likes": 13646,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "powershell"
-      ],
-      "ai_summary": "《actions / runner-images》的主要内容是：GitHub Actions runner images。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-09T23:14:31.937Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796858060966_4",
-      "title": "recloudstream / cloudstream",
-      "summary": "Android app for streaming and downloading media.",
-      "url": "https://github.com/recloudstream/cloudstream",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-09T23:14:20.966Z",
-      "likes": 11563,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "kotlin"
-      ],
-      "ai_summary": "《recloudstream / cloudstream》的主要内容是：Android app for streaming and downloading media。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-09T23:14:31.939Z",
+      "summarized_at": "2026-12-11T01:18:48.086Z",
       "summary_status": "success"
     }
   ]

@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-11T01:18:48.087Z",
+    "date": "2026-12-11",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1796951915480",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T11:21:08.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《OpenAI’s chief scientist: “We must establish a stopping point”》的主要内容是：Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before。“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday。“I’m worried that unchecked development could lead to system。（来源：arXiv.org）",
+      "summarized_at": "2026-12-11T01:18:43.511Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917090_0",
+      "title": "f / prompts.chat",
+      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "url": "https://github.com/f/prompts.chat",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.090Z",
+      "likes": 179793,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "mdx"
+      ],
+      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:43.546Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917092_1",
+      "title": "trufflesecurity / trufflehog",
+      "summary": "Find, verify, and analyze leaked credentials",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.092Z",
+      "likes": 30002,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:45.787Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917093_2",
+      "title": "hummingbot / hummingbot",
+      "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
+      "url": "https://github.com/hummingbot/hummingbot",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.093Z",
+      "likes": 21687,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《hummingbot / hummingbot》的主要内容是：Open source software that helps you create and deploy high-frequency crypto trading bots。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:45.783Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917094_3",
+      "title": "Z4nzu / hackingtool",
+      "summary": "ALL IN ONE Hacking Tool For Hackers",
+      "url": "https://github.com/Z4nzu/hackingtool",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.094Z",
+      "likes": 82566,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《Z4nzu / hackingtool》的主要内容是：ALL IN ONE Hacking Tool For Hackers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:48.026Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1796951917094_4",
+      "title": "slint-ui / slint",
+      "summary": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
+      "url": "https://github.com/slint-ui/slint",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-11T01:18:37.094Z",
+      "likes": 24940,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "rust"
+      ],
+      "ai_summary": "《slint-ui / slint》的主要内容是：Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-11T01:18:48.086Z",
+      "summary_status": "success"
+    }
+  ]
+}
