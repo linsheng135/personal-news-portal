@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-12T01:18:54.360Z",
+    "date": "2026-12-12",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797038321841",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T18:28:21.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
+      "summarized_at": "2026-12-12T01:18:49.893Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323104_0",
+      "title": "sundowndev / phoneinfoga",
+      "summary": "Information gathering framework for phone numbers",
+      "url": "https://github.com/sundowndev/phoneinfoga",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.104Z",
+      "likes": 18843,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《sundowndev / phoneinfoga》的主要内容是：Information gathering framework for phone numbers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:49.886Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323105_1",
+      "title": "psf / black",
+      "summary": "The uncompromising Python code formatter",
+      "url": "https://github.com/psf/black",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.105Z",
+      "likes": 42286,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《psf / black》的主要内容是：The uncompromising Python code formatter。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:52.124Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323106_2",
+      "title": "jrouwe / JoltPhysics",
+      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.106Z",
+      "likes": 13076,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:52.122Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323107_3",
+      "title": "simdjson / simdjson",
+      "summary": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "url": "https://github.com/simdjson/simdjson",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.107Z",
+      "likes": 24895,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《simdjson / simdjson》的主要内容是：Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node。js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:54.358Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323107_4",
+      "title": "n8n-io / n8n",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.107Z",
+      "likes": 213878,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《n8n-io / n8n》的主要内容是：Fair-code workflow automation platform with native AI capabilities。Combine visual building with custom code, self-host or cloud, 400+ integrations。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:54.352Z",
+      "summary_status": "success"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-11T01:18:48.087Z",
+    "generated_at": "2026-12-12T01:18:54.359Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,24 @@
   },
   "data": [
     {
-      "id": "arxiv_1796951915480",
+      "id": "arxiv_1797038321841",
+      "title": "Why dim software factories are the way forward",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme...",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-11T18:23:07.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why dim software factories are the way forward》的主要内容是：In the 1980s, most automobiles were not built as well as they are today。Often, the parts didn’t quite fit together, and they came off the assembly line still needing work。Manufacturers were building for volume, with a fix-at-the-end mindset。（来源：arXiv.org）",
+      "summarized_at": "2026-12-12T01:18:45.427Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797038321841",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -25,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-11T01:18:39.029Z",
+      "summarized_at": "2026-12-12T01:18:45.426Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796951915480",
+      "id": "arxiv_1797038321841",
       "title": "Fraud prevention as a catalyst for growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
@@ -42,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-11T01:18:39.023Z",
+      "summarized_at": "2026-12-12T01:18:47.655Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796951915480",
+      "id": "arxiv_1797038321841",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -59,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-11T01:18:41.270Z",
+      "summarized_at": "2026-12-12T01:18:47.659Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796951915480",
+      "id": "arxiv_1797038321841",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -76,119 +93,102 @@
         "academic"
       ],
       "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-11T01:18:41.269Z",
+      "summarized_at": "2026-12-12T01:18:49.893Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1796951915480",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to system...",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-07T11:21:08.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《OpenAI’s chief scientist: “We must establish a stopping point”》的主要内容是：Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before。“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday。“I’m worried that unchecked development could lead to system。（来源：arXiv.org）",
-      "summarized_at": "2026-12-11T01:18:43.511Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796951917090_0",
-      "title": "f / prompts.chat",
-      "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "url": "https://github.com/f/prompts.chat",
+      "id": "github_1797038323104_0",
+      "title": "sundowndev / phoneinfoga",
+      "summary": "Information gathering framework for phone numbers",
+      "url": "https://github.com/sundowndev/phoneinfoga",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-11T01:18:37.090Z",
-      "likes": 179793,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "mdx"
-      ],
-      "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-11T01:18:43.546Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1796951917092_1",
-      "title": "trufflesecurity / trufflehog",
-      "summary": "Find, verify, and analyze leaked credentials",
-      "url": "https://github.com/trufflesecurity/trufflehog",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-11T01:18:37.092Z",
-      "likes": 30002,
+      "published_at": "2026-12-12T01:18:43.104Z",
+      "likes": 18843,
       "tags": [
         "github",
         "open-source",
         "trending",
         "go"
       ],
-      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-11T01:18:45.787Z",
+      "ai_summary": "《sundowndev / phoneinfoga》的主要内容是：Information gathering framework for phone numbers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:49.886Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796951917093_2",
-      "title": "hummingbot / hummingbot",
-      "summary": "Open source software that helps you create and deploy high-frequency crypto trading bots",
-      "url": "https://github.com/hummingbot/hummingbot",
+      "id": "github_1797038323105_1",
+      "title": "psf / black",
+      "summary": "The uncompromising Python code formatter",
+      "url": "https://github.com/psf/black",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-11T01:18:37.093Z",
-      "likes": 21687,
+      "published_at": "2026-12-12T01:18:43.105Z",
+      "likes": 42286,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《hummingbot / hummingbot》的主要内容是：Open source software that helps you create and deploy high-frequency crypto trading bots。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-11T01:18:45.783Z",
+      "ai_summary": "《psf / black》的主要内容是：The uncompromising Python code formatter。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:52.124Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796951917094_3",
-      "title": "Z4nzu / hackingtool",
-      "summary": "ALL IN ONE Hacking Tool For Hackers",
-      "url": "https://github.com/Z4nzu/hackingtool",
+      "id": "github_1797038323106_2",
+      "title": "jrouwe / JoltPhysics",
+      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "url": "https://github.com/jrouwe/JoltPhysics",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-11T01:18:37.094Z",
-      "likes": 82566,
+      "published_at": "2026-12-12T01:18:43.106Z",
+      "likes": 13076,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "c++"
       ],
-      "ai_summary": "《Z4nzu / hackingtool》的主要内容是：ALL IN ONE Hacking Tool For Hackers。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-11T01:18:48.026Z",
+      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:52.122Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1796951917094_4",
-      "title": "slint-ui / slint",
-      "summary": "Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.",
-      "url": "https://github.com/slint-ui/slint",
+      "id": "github_1797038323107_3",
+      "title": "simdjson / simdjson",
+      "summary": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
+      "url": "https://github.com/simdjson/simdjson",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-11T01:18:37.094Z",
-      "likes": 24940,
+      "published_at": "2026-12-12T01:18:43.107Z",
+      "likes": 24895,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "rust"
+        "c++"
       ],
-      "ai_summary": "《slint-ui / slint》的主要内容是：Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-11T01:18:48.086Z",
+      "ai_summary": "《simdjson / simdjson》的主要内容是：Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node。js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:54.358Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797038323107_4",
+      "title": "n8n-io / n8n",
+      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "url": "https://github.com/n8n-io/n8n",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T01:18:43.107Z",
+      "likes": 213878,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《n8n-io / n8n》的主要内容是：Fair-code workflow automation platform with native AI capabilities。Combine visual building with custom code, self-host or cloud, 400+ integrations。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T01:18:54.352Z",
       "summary_status": "success"
     }
   ]
