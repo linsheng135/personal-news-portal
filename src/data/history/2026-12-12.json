@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "archived_at": "2026-12-12T01:18:54.360Z",
+    "archived_at": "2026-12-12T23:52:42.854Z",
     "date": "2026-12-12",
-    "items_count": 6,
+    "items_count": 12,
     "note": "每日历史存档"
   },
   "data": [
@@ -116,6 +116,118 @@
       ],
       "ai_summary": "《n8n-io / n8n》的主要内容是：Fair-code workflow automation platform with native AI capabilities。Combine visual building with custom code, self-host or cloud, 400+ integrations。（来源：GitHub Trending）",
       "summarized_at": "2026-12-12T01:18:54.352Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797119551338",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T18:28:21.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
+      "summarized_at": "2026-12-12T23:52:38.492Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552615_0",
+      "title": "NVIDIA / Megatron-LM",
+      "summary": "Framework for distributed pre-training and post-training of generative AI models.",
+      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.615Z",
+      "likes": 18713,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《NVIDIA / Megatron-LM》的主要内容是：Framework for distributed pre-training and post-training of generative AI models。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:38.494Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552616_1",
+      "title": "datahub-project / datahub",
+      "summary": "The Context Platform for your Data and AI Stack",
+      "url": "https://github.com/datahub-project/datahub",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.616Z",
+      "likes": 13092,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《datahub-project / datahub》的主要内容是：The Context Platform for your Data and AI Stack。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:40.673Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552616_2",
+      "title": "mitmproxy / mitmproxy",
+      "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "url": "https://github.com/mitmproxy/mitmproxy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.616Z",
+      "likes": 47586,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《mitmproxy / mitmproxy》的主要内容是：An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:40.674Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552617_3",
+      "title": "Vendicated / Vencord",
+      "summary": "The cutest Discord modification",
+      "url": "https://github.com/Vendicated/Vencord",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.617Z",
+      "likes": 14744,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Vendicated / Vencord》的主要内容是：The cutest Discord modification。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:42.853Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552617_4",
+      "title": "zitadel / zitadel",
+      "summary": "ZITADEL - Identity infrastructure, simplified for you.",
+      "url": "https://github.com/zitadel/zitadel",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.617Z",
+      "likes": 15802,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《zitadel / zitadel》的主要内容是：ZITADEL - Identity infrastructure, simplified for you。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:42.853Z",
       "summary_status": "success"
     }
   ]

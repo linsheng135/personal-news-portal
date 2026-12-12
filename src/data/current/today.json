@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T01:18:54.359Z",
+    "generated_at": "2026-12-12T23:52:42.854Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797038321841",
+      "id": "arxiv_1797119551338",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme...",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《Why dim software factories are the way forward》的主要内容是：In the 1980s, most automobiles were not built as well as they are today。Often, the parts didn’t quite fit together, and they came off the assembly line still needing work。Manufacturers were building for volume, with a fix-at-the-end mindset。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T01:18:45.427Z",
+      "summarized_at": "2026-12-12T23:52:34.137Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797038321841",
+      "id": "arxiv_1797119551338",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T01:18:45.426Z",
+      "summarized_at": "2026-12-12T23:52:34.136Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797038321841",
+      "id": "arxiv_1797119551338",
       "title": "Fraud prevention as a catalyst for growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T01:18:47.655Z",
+      "summarized_at": "2026-12-12T23:52:36.316Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797038321841",
+      "id": "arxiv_1797119551338",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T01:18:47.659Z",
+      "summarized_at": "2026-12-12T23:52:36.316Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797038321841",
+      "id": "arxiv_1797119551338",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -93,102 +93,102 @@
         "academic"
       ],
       "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T01:18:49.893Z",
+      "summarized_at": "2026-12-12T23:52:38.492Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797038323104_0",
-      "title": "sundowndev / phoneinfoga",
-      "summary": "Information gathering framework for phone numbers",
-      "url": "https://github.com/sundowndev/phoneinfoga",
+      "id": "github_1797119552615_0",
+      "title": "NVIDIA / Megatron-LM",
+      "summary": "Framework for distributed pre-training and post-training of generative AI models.",
+      "url": "https://github.com/NVIDIA/Megatron-LM",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T01:18:43.104Z",
-      "likes": 18843,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "go"
-      ],
-      "ai_summary": "《sundowndev / phoneinfoga》的主要内容是：Information gathering framework for phone numbers。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T01:18:49.886Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797038323105_1",
-      "title": "psf / black",
-      "summary": "The uncompromising Python code formatter",
-      "url": "https://github.com/psf/black",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-12T01:18:43.105Z",
-      "likes": 42286,
+      "published_at": "2026-12-12T23:52:32.615Z",
+      "likes": 18713,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《psf / black》的主要内容是：The uncompromising Python code formatter。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T01:18:52.124Z",
+      "ai_summary": "《NVIDIA / Megatron-LM》的主要内容是：Framework for distributed pre-training and post-training of generative AI models。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:38.494Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797038323106_2",
-      "title": "jrouwe / JoltPhysics",
-      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "url": "https://github.com/jrouwe/JoltPhysics",
+      "id": "github_1797119552616_1",
+      "title": "datahub-project / datahub",
+      "summary": "The Context Platform for your Data and AI Stack",
+      "url": "https://github.com/datahub-project/datahub",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T01:18:43.106Z",
-      "likes": 13076,
+      "published_at": "2026-12-12T23:52:32.616Z",
+      "likes": 13092,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c++"
+        "python"
       ],
-      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T01:18:52.122Z",
+      "ai_summary": "《datahub-project / datahub》的主要内容是：The Context Platform for your Data and AI Stack。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:40.673Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797038323107_3",
-      "title": "simdjson / simdjson",
-      "summary": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
-      "url": "https://github.com/simdjson/simdjson",
+      "id": "github_1797119552616_2",
+      "title": "mitmproxy / mitmproxy",
+      "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
+      "url": "https://github.com/mitmproxy/mitmproxy",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T01:18:43.107Z",
-      "likes": 24895,
+      "published_at": "2026-12-12T23:52:32.616Z",
+      "likes": 47586,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c++"
+        "python"
       ],
-      "ai_summary": "《simdjson / simdjson》的主要内容是：Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node。js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T01:18:54.358Z",
+      "ai_summary": "《mitmproxy / mitmproxy》的主要内容是：An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:40.674Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797038323107_4",
-      "title": "n8n-io / n8n",
-      "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "url": "https://github.com/n8n-io/n8n",
+      "id": "github_1797119552617_3",
+      "title": "Vendicated / Vencord",
+      "summary": "The cutest Discord modification",
+      "url": "https://github.com/Vendicated/Vencord",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T01:18:43.107Z",
-      "likes": 213878,
+      "published_at": "2026-12-12T23:52:32.617Z",
+      "likes": 14744,
       "tags": [
         "github",
         "open-source",
         "trending",
         "typescript"
       ],
-      "ai_summary": "《n8n-io / n8n》的主要内容是：Fair-code workflow automation platform with native AI capabilities。Combine visual building with custom code, self-host or cloud, 400+ integrations。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T01:18:54.352Z",
+      "ai_summary": "《Vendicated / Vencord》的主要内容是：The cutest Discord modification。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:42.853Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797119552617_4",
+      "title": "zitadel / zitadel",
+      "summary": "ZITADEL - Identity infrastructure, simplified for you.",
+      "url": "https://github.com/zitadel/zitadel",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-12T23:52:32.617Z",
+      "likes": 15802,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《zitadel / zitadel》的主要内容是：ZITADEL - Identity infrastructure, simplified for you。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-12T23:52:42.853Z",
       "summary_status": "success"
     }
   ]
