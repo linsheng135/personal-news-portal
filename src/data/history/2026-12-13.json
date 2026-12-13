@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-13T23:37:10.775Z",
+    "date": "2026-12-13",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797205019115",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-07T18:28:21.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
+      "summarized_at": "2026-12-13T23:37:06.367Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020488_0",
+      "title": "antoniaci / blackbird",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.488Z",
+      "likes": 10833,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:06.372Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020490_1",
+      "title": "hrydgard / ppsspp",
+      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "url": "https://github.com/hrydgard/ppsspp",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.490Z",
+      "likes": 15236,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:08.573Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020491_2",
+      "title": "tiann / KernelSU",
+      "summary": "A Kernel based root solution for Android",
+      "url": "https://github.com/tiann/KernelSU",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.491Z",
+      "likes": 21931,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "kotlin"
+      ],
+      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:08.569Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020491_3",
+      "title": "AlexandreRouma / SDRPlusPlus",
+      "summary": "Cross-Platform SDR Software",
+      "url": "https://github.com/AlexandreRouma/SDRPlusPlus",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.491Z",
+      "likes": 6713,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《AlexandreRouma / SDRPlusPlus》的主要内容是：Cross-Platform SDR Software。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:10.773Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020492_4",
+      "title": "DouyinFE / semi-design",
+      "summary": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.492Z",
+      "likes": 10728,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《DouyinFE / semi-design》的主要内容是：🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in。🎨Provide 3000+ Design Tokens, easy to build your design system。Make Semi Design to Any Design。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:10.774Z",
+      "summary_status": "success"
+    }
+  ]
+}

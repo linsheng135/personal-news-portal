@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-12T23:52:42.854Z",
+    "generated_at": "2026-12-13T23:37:10.774Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797119551338",
+      "id": "arxiv_1797205019115",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme...",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《Why dim software factories are the way forward》的主要内容是：In the 1980s, most automobiles were not built as well as they are today。Often, the parts didn’t quite fit together, and they came off the assembly line still needing work。Manufacturers were building for volume, with a fix-at-the-end mindset。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T23:52:34.137Z",
+      "summarized_at": "2026-12-13T23:37:01.973Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797119551338",
+      "id": "arxiv_1797205019115",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T23:52:34.136Z",
+      "summarized_at": "2026-12-13T23:37:01.972Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797119551338",
+      "id": "arxiv_1797205019115",
       "title": "Fraud prevention as a catalyst for growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T23:52:36.316Z",
+      "summarized_at": "2026-12-13T23:37:04.172Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797119551338",
+      "id": "arxiv_1797205019115",
       "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T23:52:36.316Z",
+      "summarized_at": "2026-12-13T23:37:04.171Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797119551338",
+      "id": "arxiv_1797205019115",
       "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
       "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
@@ -93,102 +93,102 @@
         "academic"
       ],
       "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-12T23:52:38.492Z",
+      "summarized_at": "2026-12-13T23:37:06.367Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797119552615_0",
-      "title": "NVIDIA / Megatron-LM",
-      "summary": "Framework for distributed pre-training and post-training of generative AI models.",
-      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "id": "github_1797205020488_0",
+      "title": "antoniaci / blackbird",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T23:52:32.615Z",
-      "likes": 18713,
+      "published_at": "2026-12-13T23:37:00.488Z",
+      "likes": 10833,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《NVIDIA / Megatron-LM》的主要内容是：Framework for distributed pre-training and post-training of generative AI models。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T23:52:38.494Z",
+      "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:06.372Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797119552616_1",
-      "title": "datahub-project / datahub",
-      "summary": "The Context Platform for your Data and AI Stack",
-      "url": "https://github.com/datahub-project/datahub",
+      "id": "github_1797205020490_1",
+      "title": "hrydgard / ppsspp",
+      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "url": "https://github.com/hrydgard/ppsspp",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T23:52:32.616Z",
-      "likes": 13092,
+      "published_at": "2026-12-13T23:37:00.490Z",
+      "likes": 15236,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "c++"
       ],
-      "ai_summary": "《datahub-project / datahub》的主要内容是：The Context Platform for your Data and AI Stack。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T23:52:40.673Z",
+      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:08.573Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797119552616_2",
-      "title": "mitmproxy / mitmproxy",
-      "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
-      "url": "https://github.com/mitmproxy/mitmproxy",
+      "id": "github_1797205020491_2",
+      "title": "tiann / KernelSU",
+      "summary": "A Kernel based root solution for Android",
+      "url": "https://github.com/tiann/KernelSU",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T23:52:32.616Z",
-      "likes": 47586,
+      "published_at": "2026-12-13T23:37:00.491Z",
+      "likes": 21931,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "kotlin"
       ],
-      "ai_summary": "《mitmproxy / mitmproxy》的主要内容是：An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T23:52:40.674Z",
+      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:08.569Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797119552617_3",
-      "title": "Vendicated / Vencord",
-      "summary": "The cutest Discord modification",
-      "url": "https://github.com/Vendicated/Vencord",
+      "id": "github_1797205020491_3",
+      "title": "AlexandreRouma / SDRPlusPlus",
+      "summary": "Cross-Platform SDR Software",
+      "url": "https://github.com/AlexandreRouma/SDRPlusPlus",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-12T23:52:32.617Z",
-      "likes": 14744,
+      "published_at": "2026-12-13T23:37:00.491Z",
+      "likes": 6713,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《AlexandreRouma / SDRPlusPlus》的主要内容是：Cross-Platform SDR Software。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:10.773Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797205020492_4",
+      "title": "DouyinFE / semi-design",
+      "summary": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+      "url": "https://github.com/DouyinFE/semi-design",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-13T23:37:00.492Z",
+      "likes": 10728,
       "tags": [
         "github",
         "open-source",
         "trending",
         "typescript"
       ],
-      "ai_summary": "《Vendicated / Vencord》的主要内容是：The cutest Discord modification。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T23:52:42.853Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797119552617_4",
-      "title": "zitadel / zitadel",
-      "summary": "ZITADEL - Identity infrastructure, simplified for you.",
-      "url": "https://github.com/zitadel/zitadel",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-12T23:52:32.617Z",
-      "likes": 15802,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "go"
-      ],
-      "ai_summary": "《zitadel / zitadel》的主要内容是：ZITADEL - Identity infrastructure, simplified for you。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-12T23:52:42.853Z",
+      "ai_summary": "《DouyinFE / semi-design》的主要内容是：🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in。🎨Provide 3000+ Design Tokens, easy to build your design system。Make Semi Design to Any Design。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-13T23:37:10.774Z",
       "summary_status": "success"
     }
   ]
