@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-13T23:37:10.774Z",
+    "generated_at": "2026-12-15T04:44:22.233Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,41 @@
   },
   "data": [
     {
-      "id": "arxiv_1797205019115",
+      "id": "arxiv_1797309850308",
+      "title": "The AI clone economy",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New...",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-14T18:07:49.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《The AI clone economy》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New。（来源：arXiv.org）",
+      "summarized_at": "2026-12-15T04:44:13.436Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797309850308",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st...",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-14T10:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Doctors are getting paid $500 an hour to create AI clones of themselves》的主要内容是：Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing。The st。（来源：arXiv.org）",
+      "summarized_at": "2026-12-15T04:44:13.441Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797309850308",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme...",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -25,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Why dim software factories are the way forward》的主要内容是：In the 1980s, most automobiles were not built as well as they are today。Often, the parts didn’t quite fit together, and they came off the assembly line still needing work。Manufacturers were building for volume, with a fix-at-the-end mindset。（来源：arXiv.org）",
-      "summarized_at": "2026-12-13T23:37:01.973Z",
+      "summarized_at": "2026-12-15T04:44:15.639Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797205019115",
+      "id": "arxiv_1797309850308",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -42,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-13T23:37:01.972Z",
+      "summarized_at": "2026-12-15T04:44:15.635Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797205019115",
+      "id": "arxiv_1797309850308",
       "title": "Fraud prevention as a catalyst for growth",
       "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
       "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
@@ -59,52 +93,37 @@
         "academic"
       ],
       "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-13T23:37:04.172Z",
+      "summarized_at": "2026-12-15T04:44:17.837Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797205019115",
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t...",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "source": "arXiv.org",
+      "id": "github_1797309851856_0",
+      "title": "openai / openai-cookbook",
+      "summary": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-08T17:00:00.000Z",
+      "published_at": "2026-12-15T04:44:11.856Z",
+      "likes": 78208,
       "tags": [
-        "research",
-        "ai-papers",
-        "academic"
+        "github",
+        "open-source",
+        "trending",
+        "jupyter notebook"
       ],
-      "ai_summary": "《The creator of Pokémon Go has built an AI model that mirrors the real world》的主要内容是：Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible。The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t。（来源：arXiv.org）",
-      "summarized_at": "2026-12-13T23:37:04.171Z",
+      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:17.831Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797205019115",
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor...",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-07T18:28:21.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《AI’s cryptography scare exposed a communication problem that isn’t going away》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor。（来源：arXiv.org）",
-      "summarized_at": "2026-12-13T23:37:06.367Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797205020488_0",
+      "id": "github_1797309851856_1",
       "title": "antoniaci / blackbird",
       "summary": "An OSINT tool to search for accounts by username and email in social networks.",
       "url": "https://github.com/antoniaci/blackbird",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-13T23:37:00.488Z",
-      "likes": 10833,
+      "published_at": "2026-12-15T04:44:11.856Z",
+      "likes": 11216,
       "tags": [
         "github",
         "open-source",
@@ -112,37 +131,18 @@
         "python"
       ],
       "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-13T23:37:06.372Z",
+      "summarized_at": "2026-12-15T04:44:20.034Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797205020490_1",
-      "title": "hrydgard / ppsspp",
-      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-      "url": "https://github.com/hrydgard/ppsspp",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-13T23:37:00.490Z",
-      "likes": 15236,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "c++"
-      ],
-      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-13T23:37:08.573Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797205020491_2",
+      "id": "github_1797309851857_2",
       "title": "tiann / KernelSU",
       "summary": "A Kernel based root solution for Android",
       "url": "https://github.com/tiann/KernelSU",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-13T23:37:00.491Z",
-      "likes": 21931,
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 22017,
       "tags": [
         "github",
         "open-source",
@@ -150,45 +150,45 @@
         "kotlin"
       ],
       "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-13T23:37:08.569Z",
+      "summarized_at": "2026-12-15T04:44:20.027Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797205020491_3",
-      "title": "AlexandreRouma / SDRPlusPlus",
-      "summary": "Cross-Platform SDR Software",
-      "url": "https://github.com/AlexandreRouma/SDRPlusPlus",
+      "id": "github_1797309851857_3",
+      "title": "NationalSecurityAgency / ghidra",
+      "summary": "Ghidra is a software reverse engineering (SRE) framework",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-13T23:37:00.491Z",
-      "likes": 6713,
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 103078,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "java"
+      ],
+      "ai_summary": "《NationalSecurityAgency / ghidra》的主要内容是：Ghidra is a software reverse engineering (SRE) framework。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:22.233Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851857_4",
+      "title": "hrydgard / ppsspp",
+      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "url": "https://github.com/hrydgard/ppsspp",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 15271,
       "tags": [
         "github",
         "open-source",
         "trending",
         "c++"
       ],
-      "ai_summary": "《AlexandreRouma / SDRPlusPlus》的主要内容是：Cross-Platform SDR Software。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-13T23:37:10.773Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797205020492_4",
-      "title": "DouyinFE / semi-design",
-      "summary": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
-      "url": "https://github.com/DouyinFE/semi-design",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-13T23:37:00.492Z",
-      "likes": 10728,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "typescript"
-      ],
-      "ai_summary": "《DouyinFE / semi-design》的主要内容是：🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in。🎨Provide 3000+ Design Tokens, easy to build your design system。Make Semi Design to Any Design。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-13T23:37:10.774Z",
+      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:22.229Z",
       "summary_status": "success"
     }
   ]

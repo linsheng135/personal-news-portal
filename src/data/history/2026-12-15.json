@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-15T04:44:22.234Z",
+    "date": "2026-12-15",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797309850308",
+      "title": "Fraud prevention as a catalyst for growth",
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-09T14:22:13.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
+      "summarized_at": "2026-12-15T04:44:17.837Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851856_0",
+      "title": "openai / openai-cookbook",
+      "summary": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.856Z",
+      "likes": 78208,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "jupyter notebook"
+      ],
+      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:17.831Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851856_1",
+      "title": "antoniaci / blackbird",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.856Z",
+      "likes": 11216,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:20.034Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851857_2",
+      "title": "tiann / KernelSU",
+      "summary": "A Kernel based root solution for Android",
+      "url": "https://github.com/tiann/KernelSU",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 22017,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "kotlin"
+      ],
+      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:20.027Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851857_3",
+      "title": "NationalSecurityAgency / ghidra",
+      "summary": "Ghidra is a software reverse engineering (SRE) framework",
+      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 103078,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "java"
+      ],
+      "ai_summary": "《NationalSecurityAgency / ghidra》的主要内容是：Ghidra is a software reverse engineering (SRE) framework。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:22.233Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797309851857_4",
+      "title": "hrydgard / ppsspp",
+      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
+      "url": "https://github.com/hrydgard/ppsspp",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-15T04:44:11.857Z",
+      "likes": 15271,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-15T04:44:22.229Z",
+      "summary_status": "success"
+    }
+  ]
+}
