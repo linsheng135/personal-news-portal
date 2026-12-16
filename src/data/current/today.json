@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-15T04:44:22.233Z",
+    "generated_at": "2026-12-16T03:35:26.474Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,8 +12,25 @@
   },
   "data": [
     {
-      "id": "arxiv_1797309850308",
-      "title": "The AI clone economy",
+      "id": "arxiv_1797392113258",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
+      "summarized_at": "2026-12-16T03:35:17.610Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797392113259",
+      "title": "We might be easier to clone than we think",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New...",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "source": "arXiv.org",
@@ -24,12 +41,12 @@
         "ai-papers",
         "academic"
       ],
-      "ai_summary": "《The AI clone economy》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New。（来源：arXiv.org）",
-      "summarized_at": "2026-12-15T04:44:13.436Z",
+      "ai_summary": "《We might be easier to clone than we think》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New。（来源：arXiv.org）",
+      "summarized_at": "2026-12-16T03:35:17.611Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797309850308",
+      "id": "arxiv_1797392113259",
       "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st...",
       "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
@@ -42,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Doctors are getting paid $500 an hour to create AI clones of themselves》的主要内容是：Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing。The st。（来源：arXiv.org）",
-      "summarized_at": "2026-12-15T04:44:13.441Z",
+      "summarized_at": "2026-12-16T03:35:19.827Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797309850308",
+      "id": "arxiv_1797392113259",
       "title": "Why dim software factories are the way forward",
       "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme...",
       "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
@@ -59,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Why dim software factories are the way forward》的主要内容是：In the 1980s, most automobiles were not built as well as they are today。Often, the parts didn’t quite fit together, and they came off the assembly line still needing work。Manufacturers were building for volume, with a fix-at-the-end mindset。（来源：arXiv.org）",
-      "summarized_at": "2026-12-15T04:44:15.639Z",
+      "summarized_at": "2026-12-16T03:35:19.827Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797309850308",
+      "id": "arxiv_1797392113259",
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -76,54 +93,56 @@
         "academic"
       ],
       "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
-      "summarized_at": "2026-12-15T04:44:15.635Z",
+      "summarized_at": "2026-12-16T03:35:22.040Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797309850308",
-      "title": "Fraud prevention as a catalyst for growth",
-      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading document...",
-      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-09T14:22:13.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《Fraud prevention as a catalyst for growth》的主要内容是：At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently。It was struggling to scale, however。New applicants had to go through a cumbersome process of uploading document。（来源：arXiv.org）",
-      "summarized_at": "2026-12-15T04:44:17.837Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797309851856_0",
-      "title": "openai / openai-cookbook",
-      "summary": "Examples and guides for using the OpenAI API",
-      "url": "https://github.com/openai/openai-cookbook",
+      "id": "github_1797392115338_0",
+      "title": "aquasecurity / trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://github.com/aquasecurity/trivy",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-15T04:44:11.856Z",
-      "likes": 78208,
+      "published_at": "2026-12-16T03:35:15.338Z",
+      "likes": 40273,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "jupyter notebook"
+        "go"
       ],
-      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-15T04:44:17.831Z",
+      "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:22.035Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797309851856_1",
+      "id": "github_1797392115339_1",
+      "title": "espressif / esp-drone",
+      "summary": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
+      "url": "https://github.com/espressif/esp-drone",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.339Z",
+      "likes": 2634,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c"
+      ],
+      "ai_summary": "《espressif / esp-drone》的主要内容是：Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:24.257Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115339_2",
       "title": "antoniaci / blackbird",
       "summary": "An OSINT tool to search for accounts by username and email in social networks.",
       "url": "https://github.com/antoniaci/blackbird",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-15T04:44:11.856Z",
-      "likes": 11216,
+      "published_at": "2026-12-16T03:35:15.339Z",
+      "likes": 11260,
       "tags": [
         "github",
         "open-source",
@@ -131,64 +150,45 @@
         "python"
       ],
       "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-15T04:44:20.034Z",
+      "summarized_at": "2026-12-16T03:35:24.258Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797309851857_2",
-      "title": "tiann / KernelSU",
-      "summary": "A Kernel based root solution for Android",
-      "url": "https://github.com/tiann/KernelSU",
+      "id": "github_1797392115340_3",
+      "title": "openai / openai-cookbook",
+      "summary": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-15T04:44:11.857Z",
-      "likes": 22017,
+      "published_at": "2026-12-16T03:35:15.340Z",
+      "likes": 78346,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "kotlin"
+        "jupyter notebook"
       ],
-      "ai_summary": "《tiann / KernelSU》的主要内容是：A Kernel based root solution for Android。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-15T04:44:20.027Z",
+      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:26.468Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797309851857_3",
-      "title": "NationalSecurityAgency / ghidra",
-      "summary": "Ghidra is a software reverse engineering (SRE) framework",
-      "url": "https://github.com/NationalSecurityAgency/ghidra",
+      "id": "github_1797392115340_4",
+      "title": "project-chip / connectedhomeip",
+      "summary": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
+      "url": "https://github.com/project-chip/connectedhomeip",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-15T04:44:11.857Z",
-      "likes": 103078,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "java"
-      ],
-      "ai_summary": "《NationalSecurityAgency / ghidra》的主要内容是：Ghidra is a software reverse engineering (SRE) framework。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-15T04:44:22.233Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797309851857_4",
-      "title": "hrydgard / ppsspp",
-      "summary": "A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++. Want to contribute? Join us on Discord at https://discord.gg/5NJB6dD or just send pull requests / issues.",
-      "url": "https://github.com/hrydgard/ppsspp",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-15T04:44:11.857Z",
-      "likes": 15271,
+      "published_at": "2026-12-16T03:35:15.340Z",
+      "likes": 9027,
       "tags": [
         "github",
         "open-source",
         "trending",
         "c++"
       ],
-      "ai_summary": "《hrydgard / ppsspp》的主要内容是：A PSP emulator for Android, Windows, Mac, Linux and iOS, written in C++。Want to contribute。Join us on Discord at https://discord。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-15T04:44:22.229Z",
+      "ai_summary": "《project-chip / connectedhomeip》的主要内容是：Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:26.473Z",
       "summary_status": "success"
     }
   ]

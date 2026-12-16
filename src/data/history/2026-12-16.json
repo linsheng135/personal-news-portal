@@ -1,0 +1,139 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-16T03:35:26.474Z",
+    "date": "2026-12-16",
+    "items_count": 7,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797392113258",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
+      "summarized_at": "2026-12-16T03:35:17.610Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797392113259",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh...",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-09T14:54:05.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《A landmark report forecast AI doom by 2030. We checked if it’s on track》的主要内容是：In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years。Its lead author Daniel Kokotajlo was a former OpenAI researcher wh。（来源：arXiv.org）",
+      "summarized_at": "2026-12-16T03:35:22.040Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115338_0",
+      "title": "aquasecurity / trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.338Z",
+      "likes": 40273,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:22.035Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115339_1",
+      "title": "espressif / esp-drone",
+      "summary": "Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs.",
+      "url": "https://github.com/espressif/esp-drone",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.339Z",
+      "likes": 2634,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c"
+      ],
+      "ai_summary": "《espressif / esp-drone》的主要内容是：Mini Drone/Quadcopter Firmware for ESP32 and ESP32-S Series SoCs。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:24.257Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115339_2",
+      "title": "antoniaci / blackbird",
+      "summary": "An OSINT tool to search for accounts by username and email in social networks.",
+      "url": "https://github.com/antoniaci/blackbird",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.339Z",
+      "likes": 11260,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《antoniaci / blackbird》的主要内容是：An OSINT tool to search for accounts by username and email in social networks。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:24.258Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115340_3",
+      "title": "openai / openai-cookbook",
+      "summary": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.340Z",
+      "likes": 78346,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "jupyter notebook"
+      ],
+      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:26.468Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797392115340_4",
+      "title": "project-chip / connectedhomeip",
+      "summary": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
+      "url": "https://github.com/project-chip/connectedhomeip",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T03:35:15.340Z",
+      "likes": 9027,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《project-chip / connectedhomeip》的主要内容是：Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T03:35:26.473Z",
+      "summary_status": "success"
+    }
+  ]
+}
