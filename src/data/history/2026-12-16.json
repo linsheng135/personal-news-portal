@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "archived_at": "2026-12-16T03:35:26.474Z",
+    "archived_at": "2026-12-16T18:46:18.285Z",
     "date": "2026-12-16",
-    "items_count": 7,
+    "items_count": 13,
     "note": "每日历史存档"
   },
   "data": [
@@ -133,6 +133,118 @@
       ],
       "ai_summary": "《project-chip / connectedhomeip》的主要内容是：Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance。（来源：GitHub Trending）",
       "summarized_at": "2026-12-16T03:35:26.473Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797446766181",
+      "title": "We might be easier to clone than we think",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New...",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-14T18:07:49.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《We might be easier to clone than we think》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New。（来源：arXiv.org）",
+      "summarized_at": "2026-12-16T18:46:13.887Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797446767951_0",
+      "title": "aquasecurity / trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T18:46:07.951Z",
+      "likes": 40400,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T18:46:13.885Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797446767952_1",
+      "title": "wagtail / wagtail",
+      "summary": "A Django content management system focused on flexibility and user experience",
+      "url": "https://github.com/wagtail/wagtail",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T18:46:07.952Z",
+      "likes": 20760,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《wagtail / wagtail》的主要内容是：A Django content management system focused on flexibility and user experience。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T18:46:16.084Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797446767953_2",
+      "title": "apache / superset",
+      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T18:46:07.953Z",
+      "likes": 75974,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T18:46:16.087Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797446767954_3",
+      "title": "ruby / ruby",
+      "summary": "The Ruby Programming Language",
+      "url": "https://github.com/ruby/ruby",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T18:46:07.954Z",
+      "likes": 23904,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "ruby"
+      ],
+      "ai_summary": "《ruby / ruby》的主要内容是：The Ruby Programming Language。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T18:46:18.284Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797446767954_4",
+      "title": "openai / openai-cookbook",
+      "summary": "Examples and guides for using the OpenAI API",
+      "url": "https://github.com/openai/openai-cookbook",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-16T18:46:07.954Z",
+      "likes": 78378,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "jupyter notebook"
+      ],
+      "ai_summary": "《openai / openai-cookbook》的主要内容是：Examples and guides for using the OpenAI API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-16T18:46:18.283Z",
       "summary_status": "success"
     }
   ]
