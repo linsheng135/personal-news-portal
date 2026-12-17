@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-17T14:58:51.156Z",
+    "date": "2026-12-17",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797519518372",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
+      "summarized_at": "2026-12-17T14:58:46.739Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797519519943_0",
+      "title": "aquasecurity / trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-17T14:58:39.943Z",
+      "likes": 40704,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-17T14:58:46.738Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797519519944_1",
+      "title": "apache / superset",
+      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-17T14:58:39.944Z",
+      "likes": 75997,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-17T14:58:48.914Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797519519944_2",
+      "title": "huggingface / diffusers",
+      "summary": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
+      "url": "https://github.com/huggingface/diffusers",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-17T14:58:39.944Z",
+      "likes": 35121,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《huggingface / diffusers》的主要内容是：🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-17T14:58:48.917Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797519519945_3",
+      "title": "Expensify / App",
+      "summary": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+      "url": "https://github.com/Expensify/App",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-17T14:58:39.945Z",
+      "likes": 5137,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《Expensify / App》的主要内容是：Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat。Help us build the next generation of Expensify by sharing feedback and contributing to the code。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-17T14:58:51.154Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797519519945_4",
+      "title": "iluwatar / java-design-patterns",
+      "summary": "Design patterns implemented in Java",
+      "url": "https://github.com/iluwatar/java-design-patterns",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-17T14:58:39.945Z",
+      "likes": 94970,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "java"
+      ],
+      "ai_summary": "《iluwatar / java-design-patterns》的主要内容是：Design patterns implemented in Java。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-17T14:58:51.094Z",
+      "summary_status": "success"
+    }
+  ]
+}
