@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-18T14:49:08.037Z",
+    "date": "2026-12-18",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797605336417",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
+      "summarized_at": "2026-12-18T14:49:03.605Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337825_0",
+      "title": "aquasecurity / trivy",
+      "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.825Z",
+      "likes": 41007,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:03.606Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337826_1",
+      "title": "ripienaar / free-for-dev",
+      "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "url": "https://github.com/ripienaar/free-for-dev",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.826Z",
+      "likes": 145903,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "html"
+      ],
+      "ai_summary": "《ripienaar / free-for-dev》的主要内容是：A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:05.788Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337827_2",
+      "title": "traefik / traefik",
+      "summary": "The Cloud Native Application Proxy",
+      "url": "https://github.com/traefik/traefik",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 66015,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《traefik / traefik》的主要内容是：The Cloud Native Application Proxy。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:05.825Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337827_3",
+      "title": "timschneeb / awesome-shizuku",
+      "summary": "Curated list of awesome Android apps making use of Shizuku",
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 11303,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《timschneeb / awesome-shizuku》的主要内容是：Curated list of awesome Android apps making use of Shizuku。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:08.036Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337827_4",
+      "title": "trufflesecurity / trufflehog",
+      "summary": "Find, verify, and analyze leaked credentials",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 30179,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:08.000Z",
+      "summary_status": "success"
+    }
+  ]
+}

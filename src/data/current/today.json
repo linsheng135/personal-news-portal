@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T14:58:51.155Z",
+    "generated_at": "2026-12-18T14:49:08.036Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797519518372",
+      "id": "arxiv_1797605336417",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《These 10 charts show what changed in AI in 2026》的主要内容是：It’s been a crazy year for AI。The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself。At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi。（来源：arXiv.org）",
-      "summarized_at": "2026-12-17T14:58:42.387Z",
+      "summarized_at": "2026-12-18T14:48:59.222Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797519518372",
+      "id": "arxiv_1797605336417",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Bots have taken over the internet. The data confirms it》的主要内容是：The internet has never been busier, but at the same time it feels awfully lonely out there。That might be because bots now outnumber humans for the first time。That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-17T14:58:42.388Z",
+      "summarized_at": "2026-12-18T14:48:59.251Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797519518372",
+      "id": "arxiv_1797605336417",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
-      "summarized_at": "2026-12-17T14:58:44.558Z",
+      "summarized_at": "2026-12-18T14:49:01.427Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797519518372",
+      "id": "arxiv_1797605336417",
       "title": "Making data security an advantage in the AI era",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Making data security an advantage in the AI era》的主要内容是：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data。But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m。（来源：arXiv.org）",
-      "summarized_at": "2026-12-17T14:58:44.563Z",
+      "summarized_at": "2026-12-18T14:49:01.426Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797519518372",
+      "id": "arxiv_1797605336417",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -93,18 +93,18 @@
         "academic"
       ],
       "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
-      "summarized_at": "2026-12-17T14:58:46.739Z",
+      "summarized_at": "2026-12-18T14:49:03.605Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797519519943_0",
+      "id": "github_1797605337825_0",
       "title": "aquasecurity / trivy",
       "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "url": "https://github.com/aquasecurity/trivy",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-17T14:58:39.943Z",
-      "likes": 40704,
+      "published_at": "2026-12-18T14:48:57.825Z",
+      "likes": 41007,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +112,83 @@
         "go"
       ],
       "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-17T14:58:46.738Z",
+      "summarized_at": "2026-12-18T14:49:03.606Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797519519944_1",
-      "title": "apache / superset",
-      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
-      "url": "https://github.com/apache/superset",
+      "id": "github_1797605337826_1",
+      "title": "ripienaar / free-for-dev",
+      "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "url": "https://github.com/ripienaar/free-for-dev",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-17T14:58:39.944Z",
-      "likes": 75997,
+      "published_at": "2026-12-18T14:48:57.826Z",
+      "likes": 145903,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "html"
+      ],
+      "ai_summary": "《ripienaar / free-for-dev》的主要内容是：A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:05.788Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337827_2",
+      "title": "traefik / traefik",
+      "summary": "The Cloud Native Application Proxy",
+      "url": "https://github.com/traefik/traefik",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 66015,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《traefik / traefik》的主要内容是：The Cloud Native Application Proxy。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:05.825Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797605337827_3",
+      "title": "timschneeb / awesome-shizuku",
+      "summary": "Curated list of awesome Android apps making use of Shizuku",
+      "url": "https://github.com/timschneeb/awesome-shizuku",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 11303,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-17T14:58:48.914Z",
+      "ai_summary": "《timschneeb / awesome-shizuku》的主要内容是：Curated list of awesome Android apps making use of Shizuku。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:08.036Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797519519944_2",
-      "title": "huggingface / diffusers",
-      "summary": "🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch.",
-      "url": "https://github.com/huggingface/diffusers",
+      "id": "github_1797605337827_4",
+      "title": "trufflesecurity / trufflehog",
+      "summary": "Find, verify, and analyze leaked credentials",
+      "url": "https://github.com/trufflesecurity/trufflehog",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-17T14:58:39.944Z",
-      "likes": 35121,
+      "published_at": "2026-12-18T14:48:57.827Z",
+      "likes": 30179,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "go"
       ],
-      "ai_summary": "《huggingface / diffusers》的主要内容是：🤗 Diffusers: State-of-the-art diffusion models for image, video, and audio generation in PyTorch。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-17T14:58:48.917Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797519519945_3",
-      "title": "Expensify / App",
-      "summary": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
-      "url": "https://github.com/Expensify/App",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-17T14:58:39.945Z",
-      "likes": 5137,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "typescript"
-      ],
-      "ai_summary": "《Expensify / App》的主要内容是：Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat。Help us build the next generation of Expensify by sharing feedback and contributing to the code。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-17T14:58:51.154Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797519519945_4",
-      "title": "iluwatar / java-design-patterns",
-      "summary": "Design patterns implemented in Java",
-      "url": "https://github.com/iluwatar/java-design-patterns",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-17T14:58:39.945Z",
-      "likes": 94970,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "java"
-      ],
-      "ai_summary": "《iluwatar / java-design-patterns》的主要内容是：Design patterns implemented in Java。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-17T14:58:51.094Z",
+      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-18T14:49:08.000Z",
       "summary_status": "success"
     }
   ]
