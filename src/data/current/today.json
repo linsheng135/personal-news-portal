@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T14:49:08.036Z",
+    "generated_at": "2026-12-19T13:57:31.449Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797605336417",
+      "id": "arxiv_1797688637967",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《These 10 charts show what changed in AI in 2026》的主要内容是：It’s been a crazy year for AI。The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself。At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi。（来源：arXiv.org）",
-      "summarized_at": "2026-12-18T14:48:59.222Z",
+      "summarized_at": "2026-12-19T13:57:22.463Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797605336417",
+      "id": "arxiv_1797688637967",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Bots have taken over the internet. The data confirms it》的主要内容是：The internet has never been busier, but at the same time it feels awfully lonely out there。That might be because bots now outnumber humans for the first time。That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-18T14:48:59.251Z",
+      "summarized_at": "2026-12-19T13:57:22.461Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797605336417",
+      "id": "arxiv_1797688637967",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
-      "summarized_at": "2026-12-18T14:49:01.427Z",
+      "summarized_at": "2026-12-19T13:57:24.767Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797605336417",
+      "id": "arxiv_1797688637967",
       "title": "Making data security an advantage in the AI era",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Making data security an advantage in the AI era》的主要内容是：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data。But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m。（来源：arXiv.org）",
-      "summarized_at": "2026-12-18T14:49:01.426Z",
+      "summarized_at": "2026-12-19T13:57:24.664Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797605336417",
+      "id": "arxiv_1797688637967",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -93,18 +93,37 @@
         "academic"
       ],
       "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
-      "summarized_at": "2026-12-18T14:49:03.605Z",
+      "summarized_at": "2026-12-19T13:57:27.048Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797605337825_0",
+      "id": "github_1797688639864_0",
+      "title": "immich-app / immich",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "url": "https://github.com/immich-app/immich",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-19T13:57:19.864Z",
+      "likes": 122009,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-19T13:57:26.964Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797688639865_1",
       "title": "aquasecurity / trivy",
       "summary": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "url": "https://github.com/aquasecurity/trivy",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-18T14:48:57.825Z",
-      "likes": 41007,
+      "published_at": "2026-12-19T13:57:19.865Z",
+      "likes": 41204,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +131,64 @@
         "go"
       ],
       "ai_summary": "《aquasecurity / trivy》的主要内容是：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-18T14:49:03.606Z",
+      "summarized_at": "2026-12-19T13:57:29.248Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797605337826_1",
-      "title": "ripienaar / free-for-dev",
-      "summary": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
-      "url": "https://github.com/ripienaar/free-for-dev",
+      "id": "github_1797688639866_2",
+      "title": "openbq-org / OpenBB",
+      "summary": "Open Data Platform for analysts, quants and AI agents.",
+      "url": "https://github.com/openbq-org/OpenBB",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-18T14:48:57.826Z",
-      "likes": 145903,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "html"
-      ],
-      "ai_summary": "《ripienaar / free-for-dev》的主要内容是：A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-18T14:49:05.788Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797605337827_2",
-      "title": "traefik / traefik",
-      "summary": "The Cloud Native Application Proxy",
-      "url": "https://github.com/traefik/traefik",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-18T14:48:57.827Z",
-      "likes": 66015,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "go"
-      ],
-      "ai_summary": "《traefik / traefik》的主要内容是：The Cloud Native Application Proxy。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-18T14:49:05.825Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797605337827_3",
-      "title": "timschneeb / awesome-shizuku",
-      "summary": "Curated list of awesome Android apps making use of Shizuku",
-      "url": "https://github.com/timschneeb/awesome-shizuku",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-18T14:48:57.827Z",
-      "likes": 11303,
+      "published_at": "2026-12-19T13:57:19.866Z",
+      "likes": 76557,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《timschneeb / awesome-shizuku》的主要内容是：Curated list of awesome Android apps making use of Shizuku。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-18T14:49:08.036Z",
+      "ai_summary": "《openbq-org / OpenBB》的主要内容是：Open Data Platform for analysts, quants and AI agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-19T13:57:29.245Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797605337827_4",
-      "title": "trufflesecurity / trufflehog",
-      "summary": "Find, verify, and analyze leaked credentials",
-      "url": "https://github.com/trufflesecurity/trufflehog",
+      "id": "github_1797688639866_3",
+      "title": "project-chip / connectedhomeip",
+      "summary": "Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance.",
+      "url": "https://github.com/project-chip/connectedhomeip",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-18T14:48:57.827Z",
-      "likes": 30179,
+      "published_at": "2026-12-19T13:57:19.866Z",
+      "likes": 9041,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "go"
+        "c++"
       ],
-      "ai_summary": "《trufflesecurity / trufflehog》的主要内容是：Find, verify, and analyze leaked credentials。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-18T14:49:08.000Z",
+      "ai_summary": "《project-chip / connectedhomeip》的主要内容是：Matter (formerly Project CHIP) creates more connections between more objects, simplifying development for manufacturers and increasing compatibility for consumers, guided by the Connectivity Standards Alliance。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-19T13:57:31.449Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797688639867_4",
+      "title": "hoppscotch / hoppscotch",
+      "summary": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-19T13:57:19.867Z",
+      "likes": 81152,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《hoppscotch / hoppscotch》的主要内容是：Open-Source API Development Ecosystem • https://hoppscotch。io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-19T13:57:31.444Z",
       "summary_status": "success"
     }
   ]
