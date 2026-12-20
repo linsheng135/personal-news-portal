@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-20T14:12:15.460Z",
+    "date": "2026-12-20",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797775922106",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-15T08:24:23.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
+      "summarized_at": "2026-12-20T14:12:10.936Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797775923729_0",
+      "title": "immich-app / immich",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "url": "https://github.com/immich-app/immich",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-20T14:12:03.729Z",
+      "likes": 122669,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-20T14:12:10.949Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797775923730_1",
+      "title": "oven-sh / bun",
+      "summary": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "url": "https://github.com/oven-sh/bun",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-20T14:12:03.730Z",
+      "likes": 97456,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "rust"
+      ],
+      "ai_summary": "《oven-sh / bun》的主要内容是：Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-20T14:12:13.188Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797775923731_2",
+      "title": "electron / electron",
+      "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "url": "https://github.com/electron/electron",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-20T14:12:03.731Z",
+      "likes": 124429,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《electron / electron》的主要内容是：Build cross-platform desktop apps with JavaScript, HTML, and CSS。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-20T14:12:13.187Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797775923732_3",
+      "title": "meshery / meshery",
+      "summary": "Meshery, the cloud native manager",
+      "url": "https://github.com/meshery/meshery",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-20T14:12:03.732Z",
+      "likes": 12572,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《meshery / meshery》的主要内容是：Meshery, the cloud native manager。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-20T14:12:15.424Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797775923733_4",
+      "title": "openbq-org / OpenBB",
+      "summary": "Open Data Platform for analysts, quants and AI agents.",
+      "url": "https://github.com/openbq-org/OpenBB",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-20T14:12:03.733Z",
+      "likes": 76635,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《openbq-org / OpenBB》的主要内容是：Open Data Platform for analysts, quants and AI agents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-20T14:12:15.459Z",
+      "summary_status": "success"
+    }
+  ]
+}
