@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-20T14:12:15.459Z",
+    "generated_at": "2026-12-21T17:43:47.485Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797775922106",
+      "id": "arxiv_1797875014831",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《These 10 charts show what changed in AI in 2026》的主要内容是：It’s been a crazy year for AI。The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself。At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi。（来源：arXiv.org）",
-      "summarized_at": "2026-12-20T14:12:06.400Z",
+      "summarized_at": "2026-12-21T17:43:38.637Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797775922106",
+      "id": "arxiv_1797875014831",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Bots have taken over the internet. The data confirms it》的主要内容是：The internet has never been busier, but at the same time it feels awfully lonely out there。That might be because bots now outnumber humans for the first time。That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-20T14:12:06.399Z",
+      "summarized_at": "2026-12-21T17:43:38.636Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797775922106",
+      "id": "arxiv_1797875014831",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
-      "summarized_at": "2026-12-20T14:12:08.704Z",
+      "summarized_at": "2026-12-21T17:43:40.851Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797775922106",
+      "id": "arxiv_1797875014831",
       "title": "Making data security an advantage in the AI era",
       "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
       "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Making data security an advantage in the AI era》的主要内容是：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data。But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m。（来源：arXiv.org）",
-      "summarized_at": "2026-12-20T14:12:08.636Z",
+      "summarized_at": "2026-12-21T17:43:40.847Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797775922106",
+      "id": "arxiv_1797875014831",
       "title": "AI taught robots to think. Now they need to learn to move.",
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
@@ -93,18 +93,18 @@
         "academic"
       ],
       "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
-      "summarized_at": "2026-12-20T14:12:10.936Z",
+      "summarized_at": "2026-12-21T17:43:43.060Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797775923729_0",
+      "id": "github_1797875017002_0",
       "title": "immich-app / immich",
       "summary": "High performance self-hosted photo and video management solution.",
       "url": "https://github.com/immich-app/immich",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-20T14:12:03.729Z",
-      "likes": 122669,
+      "published_at": "2026-12-21T17:43:37.002Z",
+      "likes": 123385,
       "tags": [
         "github",
         "open-source",
@@ -112,56 +112,18 @@
         "typescript"
       ],
       "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-20T14:12:10.949Z",
+      "summarized_at": "2026-12-21T17:43:43.062Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797775923730_1",
-      "title": "oven-sh / bun",
-      "summary": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "url": "https://github.com/oven-sh/bun",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-20T14:12:03.730Z",
-      "likes": 97456,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "rust"
-      ],
-      "ai_summary": "《oven-sh / bun》的主要内容是：Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-20T14:12:13.188Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797775923731_2",
-      "title": "electron / electron",
-      "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
-      "url": "https://github.com/electron/electron",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-20T14:12:03.731Z",
-      "likes": 124429,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "c++"
-      ],
-      "ai_summary": "《electron / electron》的主要内容是：Build cross-platform desktop apps with JavaScript, HTML, and CSS。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-20T14:12:13.187Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797775923732_3",
+      "id": "github_1797875017003_1",
       "title": "meshery / meshery",
       "summary": "Meshery, the cloud native manager",
       "url": "https://github.com/meshery/meshery",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-20T14:12:03.732Z",
-      "likes": 12572,
+      "published_at": "2026-12-21T17:43:37.003Z",
+      "likes": 12609,
       "tags": [
         "github",
         "open-source",
@@ -169,26 +131,64 @@
         "go"
       ],
       "ai_summary": "《meshery / meshery》的主要内容是：Meshery, the cloud native manager。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-20T14:12:15.424Z",
+      "summarized_at": "2026-12-21T17:43:45.271Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797775923733_4",
-      "title": "openbq-org / OpenBB",
-      "summary": "Open Data Platform for analysts, quants and AI agents.",
-      "url": "https://github.com/openbq-org/OpenBB",
+      "id": "github_1797875017004_2",
+      "title": "jrouwe / JoltPhysics",
+      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "url": "https://github.com/jrouwe/JoltPhysics",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-20T14:12:03.733Z",
-      "likes": 76635,
+      "published_at": "2026-12-21T17:43:37.004Z",
+      "likes": 13383,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "c++"
       ],
-      "ai_summary": "《openbq-org / OpenBB》的主要内容是：Open Data Platform for analysts, quants and AI agents。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-20T14:12:15.459Z",
+      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-21T17:43:45.272Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797875017004_3",
+      "title": "NixOS / nixpkgs",
+      "summary": "Nix Packages collection & NixOS",
+      "url": "https://github.com/NixOS/nixpkgs",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-21T17:43:37.004Z",
+      "likes": 27268,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "nix"
+      ],
+      "ai_summary": "《NixOS / nixpkgs》的主要内容是：Nix Packages collection & NixOS。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-21T17:43:47.485Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797875017004_4",
+      "title": "tokio-rs / tokio",
+      "summary": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
+      "url": "https://github.com/tokio-rs/tokio",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-21T17:43:37.004Z",
+      "likes": 34106,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "rust"
+      ],
+      "ai_summary": "《tokio-rs / tokio》的主要内容是：A runtime for writing reliable asynchronous applications with Rust。Provides I/O, networking, scheduling, timers,。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-21T17:43:47.481Z",
       "summary_status": "success"
     }
   ]
