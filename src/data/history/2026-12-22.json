@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-22T15:41:00.948Z",
+    "date": "2026-12-22",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1797954048660",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-16T13:30:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
+      "summarized_at": "2026-12-22T15:40:56.501Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050394_0",
+      "title": "vitejs / vite",
+      "summary": "Next generation frontend tooling. It's fast!",
+      "url": "https://github.com/vitejs/vite",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.394Z",
+      "likes": 84691,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《vitejs / vite》的主要内容是：Next generation frontend tooling。It's fast。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:40:56.497Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050395_1",
+      "title": "immich-app / immich",
+      "summary": "High performance self-hosted photo and video management solution.",
+      "url": "https://github.com/immich-app/immich",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.395Z",
+      "likes": 123570,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:40:58.713Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050395_2",
+      "title": "apache / superset",
+      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.395Z",
+      "likes": 76084,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:40:58.718Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050396_3",
+      "title": "oven-sh / bun",
+      "summary": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "url": "https://github.com/oven-sh/bun",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.396Z",
+      "likes": 97554,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "rust"
+      ],
+      "ai_summary": "《oven-sh / bun》的主要内容是：Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:41:00.925Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050401_4",
+      "title": "NVIDIA / cutlass",
+      "summary": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
+      "url": "https://github.com/NVIDIA/cutlass",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.401Z",
+      "likes": 10864,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《NVIDIA / cutlass》的主要内容是：CUDA Templates and Python DSLs for High-Performance Linear Algebra。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:41:00.947Z",
+      "summary_status": "success"
+    }
+  ]
+}

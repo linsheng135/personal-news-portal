@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-21T17:43:47.485Z",
+    "generated_at": "2026-12-22T15:41:00.948Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,41 @@
   },
   "data": [
     {
-      "id": "arxiv_1797875014831",
+      "id": "arxiv_1797954048660",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-22T10:00:00.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
+      "summarized_at": "2026-12-22T15:40:52.071Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797954048660",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2026-12-22T15:40:52.073Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "arxiv_1797954048660",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -25,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《These 10 charts show what changed in AI in 2026》的主要内容是：It’s been a crazy year for AI。The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself。At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi。（来源：arXiv.org）",
-      "summarized_at": "2026-12-21T17:43:38.637Z",
+      "summarized_at": "2026-12-22T15:40:54.286Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797875014831",
+      "id": "arxiv_1797954048660",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -42,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Bots have taken over the internet. The data confirms it》的主要内容是：The internet has never been busier, but at the same time it feels awfully lonely out there。That might be because bots now outnumber humans for the first time。That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-21T17:43:38.636Z",
+      "summarized_at": "2026-12-22T15:40:54.283Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797875014831",
+      "id": "arxiv_1797954048660",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -59,52 +93,37 @@
         "academic"
       ],
       "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
-      "summarized_at": "2026-12-21T17:43:40.851Z",
+      "summarized_at": "2026-12-22T15:40:56.501Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797875014831",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m...",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "arXiv.org",
+      "id": "github_1797954050394_0",
+      "title": "vitejs / vite",
+      "summary": "Next generation frontend tooling. It's fast!",
+      "url": "https://github.com/vitejs/vite",
+      "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-16T13:00:00.000Z",
+      "published_at": "2026-12-22T15:40:50.394Z",
+      "likes": 84691,
       "tags": [
-        "research",
-        "ai-papers",
-        "academic"
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
       ],
-      "ai_summary": "《Making data security an advantage in the AI era》的主要内容是：From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data。But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to m。（来源：arXiv.org）",
-      "summarized_at": "2026-12-21T17:43:40.847Z",
+      "ai_summary": "《vitejs / vite》的主要内容是：Next generation frontend tooling。It's fast。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:40:56.497Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797875014831",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders...",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "arXiv.org",
-      "category": "ai",
-      "published_at": "2026-12-15T08:24:23.000Z",
-      "tags": [
-        "research",
-        "ai-papers",
-        "academic"
-      ],
-      "ai_summary": "《AI taught robots to think. Now they need to learn to move.》的主要内容是：Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough。No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person。Each job has to be practiced on the robot’s own body。（来源：arXiv.org）",
-      "summarized_at": "2026-12-21T17:43:43.060Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797875017002_0",
+      "id": "github_1797954050395_1",
       "title": "immich-app / immich",
       "summary": "High performance self-hosted photo and video management solution.",
       "url": "https://github.com/immich-app/immich",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-21T17:43:37.002Z",
-      "likes": 123385,
+      "published_at": "2026-12-22T15:40:50.395Z",
+      "likes": 123570,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +131,64 @@
         "typescript"
       ],
       "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-21T17:43:43.062Z",
+      "summarized_at": "2026-12-22T15:40:58.713Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797875017003_1",
-      "title": "meshery / meshery",
-      "summary": "Meshery, the cloud native manager",
-      "url": "https://github.com/meshery/meshery",
+      "id": "github_1797954050395_2",
+      "title": "apache / superset",
+      "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "url": "https://github.com/apache/superset",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-21T17:43:37.003Z",
-      "likes": 12609,
+      "published_at": "2026-12-22T15:40:50.395Z",
+      "likes": 76084,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "go"
+        "python"
       ],
-      "ai_summary": "《meshery / meshery》的主要内容是：Meshery, the cloud native manager。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-21T17:43:45.271Z",
+      "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:40:58.718Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797875017004_2",
-      "title": "jrouwe / JoltPhysics",
-      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "url": "https://github.com/jrouwe/JoltPhysics",
+      "id": "github_1797954050396_3",
+      "title": "oven-sh / bun",
+      "summary": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "url": "https://github.com/oven-sh/bun",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-21T17:43:37.004Z",
-      "likes": 13383,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "c++"
-      ],
-      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-21T17:43:45.272Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797875017004_3",
-      "title": "NixOS / nixpkgs",
-      "summary": "Nix Packages collection & NixOS",
-      "url": "https://github.com/NixOS/nixpkgs",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-21T17:43:37.004Z",
-      "likes": 27268,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "nix"
-      ],
-      "ai_summary": "《NixOS / nixpkgs》的主要内容是：Nix Packages collection & NixOS。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-21T17:43:47.485Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1797875017004_4",
-      "title": "tokio-rs / tokio",
-      "summary": "A runtime for writing reliable asynchronous applications with Rust. Provides I/O, networking, scheduling, timers, ...",
-      "url": "https://github.com/tokio-rs/tokio",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-21T17:43:37.004Z",
-      "likes": 34106,
+      "published_at": "2026-12-22T15:40:50.396Z",
+      "likes": 97554,
       "tags": [
         "github",
         "open-source",
         "trending",
         "rust"
       ],
-      "ai_summary": "《tokio-rs / tokio》的主要内容是：A runtime for writing reliable asynchronous applications with Rust。Provides I/O, networking, scheduling, timers,。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-21T17:43:47.481Z",
+      "ai_summary": "《oven-sh / bun》的主要内容是：Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:41:00.925Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1797954050401_4",
+      "title": "NVIDIA / cutlass",
+      "summary": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
+      "url": "https://github.com/NVIDIA/cutlass",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-22T15:40:50.401Z",
+      "likes": 10864,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《NVIDIA / cutlass》的主要内容是：CUDA Templates and Python DSLs for High-Performance Linear Algebra。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-22T15:41:00.947Z",
       "summary_status": "success"
     }
   ]
