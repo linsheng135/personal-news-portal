@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-22T15:41:00.948Z",
+    "generated_at": "2026-12-23T15:39:16.144Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1797954048660",
+      "id": "arxiv_1798040343198",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
-      "summarized_at": "2026-12-22T15:40:52.071Z",
+      "summarized_at": "2026-12-23T15:39:07.245Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797954048660",
+      "id": "arxiv_1798040343198",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
-      "summarized_at": "2026-12-22T15:40:52.073Z",
+      "summarized_at": "2026-12-23T15:39:07.249Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797954048660",
+      "id": "arxiv_1798040343198",
       "title": "These 10 charts show what changed in AI in 2026",
       "summary": "It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi...",
       "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《These 10 charts show what changed in AI in 2026》的主要内容是：It’s been a crazy year for AI。The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself。At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with Chi。（来源：arXiv.org）",
-      "summarized_at": "2026-12-22T15:40:54.286Z",
+      "summarized_at": "2026-12-23T15:39:09.478Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797954048660",
+      "id": "arxiv_1798040343198",
       "title": "Bots have taken over the internet. The data confirms it",
       "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap...",
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《Bots have taken over the internet. The data confirms it》的主要内容是：The internet has never been busier, but at the same time it feels awfully lonely out there。That might be because bots now outnumber humans for the first time。That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrap。（来源：arXiv.org）",
-      "summarized_at": "2026-12-22T15:40:54.283Z",
+      "summarized_at": "2026-12-23T15:39:09.471Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1797954048660",
+      "id": "arxiv_1798040343198",
       "title": "Modernizing enterprise infrastructure for AI",
       "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home....",
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
@@ -93,18 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Modernizing enterprise infrastructure for AI》的主要内容是：For 15 years, cloud-first was the prevailing approach for enterprise IT。The presumption was that new workloads belonged in the cloud, unless there was a compelling exception。But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home。（来源：arXiv.org）",
-      "summarized_at": "2026-12-22T15:40:56.501Z",
+      "summarized_at": "2026-12-23T15:39:11.700Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797954050394_0",
+      "id": "github_1798040345484_0",
       "title": "vitejs / vite",
       "summary": "Next generation frontend tooling. It's fast!",
       "url": "https://github.com/vitejs/vite",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-22T15:40:50.394Z",
-      "likes": 84691,
+      "published_at": "2026-12-23T15:39:05.484Z",
+      "likes": 84963,
       "tags": [
         "github",
         "open-source",
@@ -112,18 +112,18 @@
         "typescript"
       ],
       "ai_summary": "《vitejs / vite》的主要内容是：Next generation frontend tooling。It's fast。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-22T15:40:56.497Z",
+      "summarized_at": "2026-12-23T15:39:11.701Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797954050395_1",
+      "id": "github_1798040345484_1",
       "title": "immich-app / immich",
       "summary": "High performance self-hosted photo and video management solution.",
       "url": "https://github.com/immich-app/immich",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-22T15:40:50.395Z",
-      "likes": 123570,
+      "published_at": "2026-12-23T15:39:05.484Z",
+      "likes": 123707,
       "tags": [
         "github",
         "open-source",
@@ -131,18 +131,18 @@
         "typescript"
       ],
       "ai_summary": "《immich-app / immich》的主要内容是：High performance self-hosted photo and video management solution。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-22T15:40:58.713Z",
+      "summarized_at": "2026-12-23T15:39:13.917Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797954050395_2",
+      "id": "github_1798040345485_2",
       "title": "apache / superset",
       "summary": "Apache Superset is a Data Visualization and Data Exploration Platform",
       "url": "https://github.com/apache/superset",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-22T15:40:50.395Z",
-      "likes": 76084,
+      "published_at": "2026-12-23T15:39:05.485Z",
+      "likes": 76094,
       "tags": [
         "github",
         "open-source",
@@ -150,18 +150,18 @@
         "python"
       ],
       "ai_summary": "《apache / superset》的主要内容是：Apache Superset is a Data Visualization and Data Exploration Platform。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-22T15:40:58.718Z",
+      "summarized_at": "2026-12-23T15:39:13.919Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797954050396_3",
+      "id": "github_1798040345485_3",
       "title": "oven-sh / bun",
       "summary": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "url": "https://github.com/oven-sh/bun",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-22T15:40:50.396Z",
-      "likes": 97554,
+      "published_at": "2026-12-23T15:39:05.485Z",
+      "likes": 97601,
       "tags": [
         "github",
         "open-source",
@@ -169,18 +169,18 @@
         "rust"
       ],
       "ai_summary": "《oven-sh / bun》的主要内容是：Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-22T15:41:00.925Z",
+      "summarized_at": "2026-12-23T15:39:16.144Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1797954050401_4",
+      "id": "github_1798040345486_4",
       "title": "NVIDIA / cutlass",
       "summary": "CUDA Templates and Python DSLs for High-Performance Linear Algebra",
       "url": "https://github.com/NVIDIA/cutlass",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-22T15:40:50.401Z",
-      "likes": 10864,
+      "published_at": "2026-12-23T15:39:05.486Z",
+      "likes": 10871,
       "tags": [
         "github",
         "open-source",
@@ -188,7 +188,7 @@
         "c++"
       ],
       "ai_summary": "《NVIDIA / cutlass》的主要内容是：CUDA Templates and Python DSLs for High-Performance Linear Algebra。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-22T15:41:00.947Z",
+      "summarized_at": "2026-12-23T15:39:16.143Z",
       "summary_status": "success"
     }
   ]
