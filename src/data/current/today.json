@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-25T15:35:05.184Z",
+    "generated_at": "2026-12-26T14:47:28.709Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1798212892282",
+      "id": "arxiv_1798296436806",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers...",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《AI is giving people an extreme case of future shock》的主要内容是：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son。While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers。（来源：arXiv.org）",
-      "summarized_at": "2026-12-25T15:34:56.420Z",
+      "summarized_at": "2026-12-26T14:47:19.996Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798212892282",
+      "id": "arxiv_1798296436806",
       "title": "See the data behind our investigation of deaths at the border",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c...",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《See the data behind our investigation of deaths at the border》的主要内容是：Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data。Now, MIT Technology Review is making that data accessible for others to analyze and build upon。We believe this information c。（来源：arXiv.org）",
-      "summarized_at": "2026-12-25T15:34:56.419Z",
+      "summarized_at": "2026-12-26T14:47:20.001Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798212892282",
+      "id": "arxiv_1798296436806",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen...",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.》的主要内容是：After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office。The investigator on the phone walked Ramírez through the results of the autopsy。Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen。（来源：arXiv.org）",
-      "summarized_at": "2026-12-25T15:34:58.605Z",
+      "summarized_at": "2026-12-26T14:47:22.176Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798212892282",
+      "id": "arxiv_1798296436806",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
-      "summarized_at": "2026-12-25T15:34:58.603Z",
+      "summarized_at": "2026-12-26T14:47:22.176Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798212892282",
+      "id": "arxiv_1798296436806",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -93,37 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
-      "summarized_at": "2026-12-25T15:35:00.790Z",
+      "summarized_at": "2026-12-26T14:47:24.352Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798212893949_0",
-      "title": "apache / kafka",
-      "summary": "Apache Kafka - A distributed event streaming platform",
-      "url": "https://github.com/apache/kafka",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-25T15:34:53.949Z",
-      "likes": 34538,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "java"
-      ],
-      "ai_summary": "《apache / kafka》的主要内容是：Apache Kafka - A distributed event streaming platform。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-25T15:35:00.788Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798212893950_1",
+      "id": "github_1798296437865_0",
       "title": "f / prompts.chat",
       "summary": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
       "url": "https://github.com/f/prompts.chat",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-25T15:34:53.950Z",
-      "likes": 181487,
+      "published_at": "2026-12-26T14:47:17.865Z",
+      "likes": 181580,
       "tags": [
         "github",
         "open-source",
@@ -131,64 +112,83 @@
         "mdx"
       ],
       "ai_summary": "《f / prompts.chat》的主要内容是：f。k。a。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-25T15:35:02.975Z",
+      "summarized_at": "2026-12-26T14:47:24.351Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798212893951_2",
-      "title": "pydantic / pydantic",
-      "summary": "Data validation using Python type hints",
-      "url": "https://github.com/pydantic/pydantic",
+      "id": "github_1798296437865_1",
+      "title": "frappe / lms",
+      "summary": "Easy to Use, 100% Open Source Learning Management System",
+      "url": "https://github.com/frappe/lms",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-25T15:34:53.951Z",
-      "likes": 30448,
+      "published_at": "2026-12-26T14:47:17.865Z",
+      "likes": 3550,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《pydantic / pydantic》的主要内容是：Data validation using Python type hints。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-25T15:35:02.976Z",
+      "ai_summary": "《frappe / lms》的主要内容是：Easy to Use, 100% Open Source Learning Management System。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-26T14:47:26.527Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798212893951_3",
-      "title": "mitmproxy / mitmproxy",
-      "summary": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
-      "url": "https://github.com/mitmproxy/mitmproxy",
+      "id": "github_1798296437866_2",
+      "title": "openai / whisper",
+      "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "url": "https://github.com/openai/whisper",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-25T15:34:53.951Z",
-      "likes": 48059,
+      "published_at": "2026-12-26T14:47:17.866Z",
+      "likes": 115707,
       "tags": [
         "github",
         "open-source",
         "trending",
         "python"
       ],
-      "ai_summary": "《mitmproxy / mitmproxy》的主要内容是：An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-25T15:35:05.157Z",
+      "ai_summary": "《openai / whisper》的主要内容是：Robust Speech Recognition via Large-Scale Weak Supervision。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-26T14:47:26.527Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798212893952_4",
-      "title": "evanw / esbuild",
-      "summary": "An extremely fast bundler for the web",
-      "url": "https://github.com/evanw/esbuild",
+      "id": "github_1798296437866_3",
+      "title": "davidjerleke / embla-carousel",
+      "summary": "A lightweight carousel library with fluid motion and great swipe precision.",
+      "url": "https://github.com/davidjerleke/embla-carousel",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-25T15:34:53.952Z",
-      "likes": 40393,
+      "published_at": "2026-12-26T14:47:17.866Z",
+      "likes": 8694,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "go"
+        "typescript"
       ],
-      "ai_summary": "《evanw / esbuild》的主要内容是：An extremely fast bundler for the web。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-25T15:35:05.184Z",
+      "ai_summary": "《davidjerleke / embla-carousel》的主要内容是：A lightweight carousel library with fluid motion and great swipe precision。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-26T14:47:28.704Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798296437866_4",
+      "title": "paperless-ngx / paperless-ngx",
+      "summary": "A community-supported open-source document management system: scan, index and archive all your documents",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-26T14:47:17.866Z",
+      "likes": 49753,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《paperless-ngx / paperless-ngx》的主要内容是：A community-supported open-source document management system: scan, index and archive all your documents。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-26T14:47:28.709Z",
       "summary_status": "success"
     }
   ]
