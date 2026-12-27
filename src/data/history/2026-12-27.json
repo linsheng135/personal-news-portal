@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-27T15:12:39.214Z",
+    "date": "2026-12-27",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1798384346698",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2026-12-27T15:12:34.724Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798384348163_0",
+      "title": "openai / whisper",
+      "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "url": "https://github.com/openai/whisper",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-27T15:12:28.163Z",
+      "likes": 116018,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《openai / whisper》的主要内容是：Robust Speech Recognition via Large-Scale Weak Supervision。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-27T15:12:34.712Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798384348164_1",
+      "title": "NVIDIA / warp",
+      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-27T15:12:28.164Z",
+      "likes": 7856,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《NVIDIA / warp》的主要内容是：A Python framework for GPU-accelerated simulation, robotics, and machine learning。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-27T15:12:36.971Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798384348165_2",
+      "title": "microsoft / playwright",
+      "summary": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
+      "url": "https://github.com/microsoft/playwright",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-27T15:12:28.165Z",
+      "likes": 103588,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《microsoft / playwright》的主要内容是：Playwright is a framework for Web Testing and Automation。It allows testing Chromium, Firefox and WebKit with a single API。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-27T15:12:36.965Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798384348166_3",
+      "title": "deepspeedai / DeepSpeed",
+      "summary": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
+      "url": "https://github.com/deepspeedai/DeepSpeed",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-27T15:12:28.166Z",
+      "likes": 43517,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《deepspeedai / DeepSpeed》的主要内容是：DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-27T15:12:39.213Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798384348166_4",
+      "title": "junegunn / fzf",
+      "summary": "🌸 A command-line fuzzy finder",
+      "url": "https://github.com/junegunn/fzf",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-27T15:12:28.166Z",
+      "likes": 85056,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《junegunn / fzf》的主要内容是：🌸 A command-line fuzzy finder。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-27T15:12:39.211Z",
+      "summary_status": "success"
+    }
+  ]
+}
