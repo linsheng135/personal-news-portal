@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-29T16:20:16.510Z",
+    "date": "2026-12-29",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1798561203863",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2026-12-29T16:20:12.099Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205620_0",
+      "title": "NVIDIA / warp",
+      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "url": "https://github.com/NVIDIA/warp",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.620Z",
+      "likes": 8919,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《NVIDIA / warp》的主要内容是：A Python framework for GPU-accelerated simulation, robotics, and machine learning。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:12.062Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205621_1",
+      "title": "PowerShell / PowerShell",
+      "summary": "PowerShell for every system!",
+      "url": "https://github.com/PowerShell/PowerShell",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 56706,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c#"
+      ],
+      "ai_summary": "《PowerShell / PowerShell》的主要内容是：PowerShell for every system。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:14.306Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205621_2",
+      "title": "openai / whisper",
+      "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "url": "https://github.com/openai/whisper",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 116806,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《openai / whisper》的主要内容是：Robust Speech Recognition via Large-Scale Weak Supervision。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:14.292Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205621_3",
+      "title": "jrouwe / JoltPhysics",
+      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "url": "https://github.com/jrouwe/JoltPhysics",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 13859,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c++"
+      ],
+      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:16.509Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205622_4",
+      "title": "codecrafters-io / build-your-own-x",
+      "summary": "Master programming by recreating your favorite technologies from scratch.",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.622Z",
+      "likes": 572023,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "markdown"
+      ],
+      "ai_summary": "《codecrafters-io / build-your-own-x》的主要内容是：Master programming by recreating your favorite technologies from scratch。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:16.505Z",
+      "summary_status": "success"
+    }
+  ]
+}

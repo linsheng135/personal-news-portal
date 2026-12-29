@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-28T18:47:14.755Z",
+    "generated_at": "2026-12-29T16:20:16.510Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1798483623208",
+      "id": "arxiv_1798561203863",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers...",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《AI is giving people an extreme case of future shock》的主要内容是：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son。While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers。（来源：arXiv.org）",
-      "summarized_at": "2026-12-28T18:47:06.046Z",
+      "summarized_at": "2026-12-29T16:20:07.624Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798483623208",
+      "id": "arxiv_1798561203863",
       "title": "See the data behind our investigation of deaths at the border",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c...",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《See the data behind our investigation of deaths at the border》的主要内容是：Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data。Now, MIT Technology Review is making that data accessible for others to analyze and build upon。We believe this information c。（来源：arXiv.org）",
-      "summarized_at": "2026-12-28T18:47:06.048Z",
+      "summarized_at": "2026-12-29T16:20:07.660Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798483623208",
+      "id": "arxiv_1798561203863",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen...",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.》的主要内容是：After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office。The investigator on the phone walked Ramírez through the results of the autopsy。Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen。（来源：arXiv.org）",
-      "summarized_at": "2026-12-28T18:47:08.224Z",
+      "summarized_at": "2026-12-29T16:20:09.867Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798483623208",
+      "id": "arxiv_1798561203863",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
-      "summarized_at": "2026-12-28T18:47:08.223Z",
+      "summarized_at": "2026-12-29T16:20:09.855Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798483623208",
+      "id": "arxiv_1798561203863",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -93,18 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
-      "summarized_at": "2026-12-28T18:47:10.402Z",
+      "summarized_at": "2026-12-29T16:20:12.099Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798483624644_0",
+      "id": "github_1798561205620_0",
       "title": "NVIDIA / warp",
       "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "url": "https://github.com/NVIDIA/warp",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-28T18:47:04.644Z",
-      "likes": 8569,
+      "published_at": "2026-12-29T16:20:05.620Z",
+      "likes": 8919,
       "tags": [
         "github",
         "open-source",
@@ -112,56 +112,37 @@
         "python"
       ],
       "ai_summary": "《NVIDIA / warp》的主要内容是：A Python framework for GPU-accelerated simulation, robotics, and machine learning。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-28T18:47:10.398Z",
+      "summarized_at": "2026-12-29T16:20:12.062Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798483624645_1",
-      "title": "SimplifyJobs / Summer2027-Internships",
-      "summary": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-      "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "id": "github_1798561205621_1",
+      "title": "PowerShell / PowerShell",
+      "summary": "PowerShell for every system!",
+      "url": "https://github.com/PowerShell/PowerShell",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-28T18:47:04.645Z",
-      "likes": 48896,
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 56706,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "c#"
       ],
-      "ai_summary": "《SimplifyJobs / Summer2027-Internships》的主要内容是：Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings。Updated daily by Simplify and Pitt CSC。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-28T18:47:12.577Z",
+      "ai_summary": "《PowerShell / PowerShell》的主要内容是：PowerShell for every system。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:14.306Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798483624645_2",
-      "title": "jrouwe / JoltPhysics",
-      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "url": "https://github.com/jrouwe/JoltPhysics",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-28T18:47:04.645Z",
-      "likes": 13800,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "c++"
-      ],
-      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-28T18:47:12.579Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798483624646_3",
+      "id": "github_1798561205621_2",
       "title": "openai / whisper",
       "summary": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "url": "https://github.com/openai/whisper",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-28T18:47:04.646Z",
-      "likes": 116666,
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 116806,
       "tags": [
         "github",
         "open-source",
@@ -169,26 +150,45 @@
         "python"
       ],
       "ai_summary": "《openai / whisper》的主要内容是：Robust Speech Recognition via Large-Scale Weak Supervision。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-28T18:47:14.755Z",
+      "summarized_at": "2026-12-29T16:20:14.292Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798483624646_4",
-      "title": "jellyfin / jellyfin",
-      "summary": "The Free Software Media System - Server Backend & API",
-      "url": "https://github.com/jellyfin/jellyfin",
+      "id": "github_1798561205621_3",
+      "title": "jrouwe / JoltPhysics",
+      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
+      "url": "https://github.com/jrouwe/JoltPhysics",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-28T18:47:04.646Z",
-      "likes": 61033,
+      "published_at": "2026-12-29T16:20:05.621Z",
+      "likes": 13859,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c#"
+        "c++"
       ],
-      "ai_summary": "《jellyfin / jellyfin》的主要内容是：The Free Software Media System - Server Backend & API。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-28T18:47:14.754Z",
+      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:16.509Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798561205622_4",
+      "title": "codecrafters-io / build-your-own-x",
+      "summary": "Master programming by recreating your favorite technologies from scratch.",
+      "url": "https://github.com/codecrafters-io/build-your-own-x",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-29T16:20:05.622Z",
+      "likes": 572023,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "markdown"
+      ],
+      "ai_summary": "《codecrafters-io / build-your-own-x》的主要内容是：Master programming by recreating your favorite technologies from scratch。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-29T16:20:16.505Z",
       "summary_status": "success"
     }
   ]
