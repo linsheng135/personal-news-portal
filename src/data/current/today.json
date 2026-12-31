@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T16:29:34.453Z",
+    "generated_at": "2026-12-31T16:09:11.451Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1798648161610",
+      "id": "arxiv_1798733338379",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers...",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《AI is giving people an extreme case of future shock》的主要内容是：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son。While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers。（来源：arXiv.org）",
-      "summarized_at": "2026-12-30T16:29:25.663Z",
+      "summarized_at": "2026-12-31T16:09:02.597Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798648161610",
+      "id": "arxiv_1798733338379",
       "title": "See the data behind our investigation of deaths at the border",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c...",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《See the data behind our investigation of deaths at the border》的主要内容是：Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data。Now, MIT Technology Review is making that data accessible for others to analyze and build upon。We believe this information c。（来源：arXiv.org）",
-      "summarized_at": "2026-12-30T16:29:25.661Z",
+      "summarized_at": "2026-12-31T16:09:02.570Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798648161610",
+      "id": "arxiv_1798733338379",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen...",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.》的主要内容是：After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office。The investigator on the phone walked Ramírez through the results of the autopsy。Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen。（来源：arXiv.org）",
-      "summarized_at": "2026-12-30T16:29:27.859Z",
+      "summarized_at": "2026-12-31T16:09:04.812Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798648161610",
+      "id": "arxiv_1798733338379",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
-      "summarized_at": "2026-12-30T16:29:27.860Z",
+      "summarized_at": "2026-12-31T16:09:04.815Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798648161610",
+      "id": "arxiv_1798733338379",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -93,37 +93,18 @@
         "academic"
       ],
       "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
-      "summarized_at": "2026-12-30T16:29:30.055Z",
+      "summarized_at": "2026-12-31T16:09:07.024Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798648163584_0",
-      "title": "GyulyVGC / sniffnet",
-      "summary": "Comfortably monitor your network traffic 🕵️‍♂️",
-      "url": "https://github.com/GyulyVGC/sniffnet",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2026-12-30T16:29:23.584Z",
-      "likes": 44442,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "rust"
-      ],
-      "ai_summary": "《GyulyVGC / sniffnet》的主要内容是：Comfortably monitor your network traffic 🕵️‍♂️。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-30T16:29:30.060Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798648163585_1",
+      "id": "github_1798733339672_0",
       "title": "poteto / hiring-without-whiteboards",
       "summary": "⭐️ Companies that don't have a broken hiring process",
       "url": "https://github.com/poteto/hiring-without-whiteboards",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-30T16:29:23.585Z",
-      "likes": 54906,
+      "published_at": "2026-12-31T16:08:59.672Z",
+      "likes": 55014,
       "tags": [
         "github",
         "open-source",
@@ -131,64 +112,82 @@
         "javascript"
       ],
       "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-30T16:29:32.253Z",
+      "summarized_at": "2026-12-31T16:09:07.024Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798648163586_2",
-      "title": "psf / black",
-      "summary": "The uncompromising Python code formatter",
-      "url": "https://github.com/psf/black",
+      "id": "github_1798733339673_1",
+      "title": "meshery / meshery",
+      "summary": "Meshery, the cloud native manager",
+      "url": "https://github.com/meshery/meshery",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-30T16:29:23.586Z",
-      "likes": 42363,
+      "published_at": "2026-12-31T16:08:59.673Z",
+      "likes": 12820,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "go"
       ],
-      "ai_summary": "《psf / black》的主要内容是：The uncompromising Python code formatter。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-30T16:29:32.252Z",
+      "ai_summary": "《meshery / meshery》的主要内容是：Meshery, the cloud native manager。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:09.235Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798648163587_3",
-      "title": "jrouwe / JoltPhysics",
-      "summary": "A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.",
-      "url": "https://github.com/jrouwe/JoltPhysics",
+      "id": "github_1798733339673_2",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-30T16:29:23.587Z",
-      "likes": 13932,
+      "published_at": "2026-12-31T16:08:59.673Z",
+      "likes": 56909,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:09.236Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339674_3",
+      "title": "withastro / astro",
+      "summary": "The web framework for content-driven websites.",
+      "url": "https://github.com/withastro/astro",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.674Z",
+      "likes": 65095,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "c++"
+        "typescript"
       ],
-      "ai_summary": "《jrouwe / JoltPhysics》的主要内容是：A multi core friendly rigid body physics and collision detection library。Written in C++。Suitable for games and VR applications。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-30T16:29:34.453Z",
+      "ai_summary": "《withastro / astro》的主要内容是：The web framework for content-driven websites。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:11.446Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798648163587_4",
-      "title": "NVIDIA / Megatron-LM",
-      "summary": "Framework for distributed pre-training and post-training of generative AI models.",
-      "url": "https://github.com/NVIDIA/Megatron-LM",
+      "id": "github_1798733339674_4",
+      "title": "PowerShell / PowerShell",
+      "summary": "PowerShell for every system!",
+      "url": "https://github.com/PowerShell/PowerShell",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2026-12-30T16:29:23.587Z",
-      "likes": 18931,
+      "published_at": "2026-12-31T16:08:59.674Z",
+      "likes": 56760,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "python"
+        "c#"
       ],
-      "ai_summary": "《NVIDIA / Megatron-LM》的主要内容是：Framework for distributed pre-training and post-training of generative AI models。（来源：GitHub Trending）",
-      "summarized_at": "2026-12-30T16:29:34.449Z",
+      "ai_summary": "《PowerShell / PowerShell》的主要内容是：PowerShell for every system。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:11.450Z",
       "summary_status": "success"
     }
   ]

@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "archived_at": "2026-12-31T16:09:11.452Z",
+    "date": "2026-12-31",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1798733338379",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2026-12-31T16:09:07.024Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339672_0",
+      "title": "poteto / hiring-without-whiteboards",
+      "summary": "⭐️ Companies that don't have a broken hiring process",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.672Z",
+      "likes": 55014,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "javascript"
+      ],
+      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:07.024Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339673_1",
+      "title": "meshery / meshery",
+      "summary": "Meshery, the cloud native manager",
+      "url": "https://github.com/meshery/meshery",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.673Z",
+      "likes": 12820,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《meshery / meshery》的主要内容是：Meshery, the cloud native manager。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:09.235Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339673_2",
+      "title": "lukasz-madon / awesome-remote-job",
+      "summary": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.673Z",
+      "likes": 56909,
+      "tags": [
+        "github",
+        "open-source",
+        "trending"
+      ],
+      "ai_summary": "《lukasz-madon / awesome-remote-job》的主要内容是：A curated list of awesome remote jobs and resources。Inspired by https://github。com/vinta/awesome-python。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:09.236Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339674_3",
+      "title": "withastro / astro",
+      "summary": "The web framework for content-driven websites.",
+      "url": "https://github.com/withastro/astro",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.674Z",
+      "likes": 65095,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "typescript"
+      ],
+      "ai_summary": "《withastro / astro》的主要内容是：The web framework for content-driven websites。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:11.446Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798733339674_4",
+      "title": "PowerShell / PowerShell",
+      "summary": "PowerShell for every system!",
+      "url": "https://github.com/PowerShell/PowerShell",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2026-12-31T16:08:59.674Z",
+      "likes": 56760,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "c#"
+      ],
+      "ai_summary": "《PowerShell / PowerShell》的主要内容是：PowerShell for every system。（来源：GitHub Trending）",
+      "summarized_at": "2026-12-31T16:09:11.450Z",
+      "summary_status": "success"
+    }
+  ]
+}
