@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2027-01-01T16:30:25.270Z",
+    "date": "2027-01-01",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1798821012851",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2027-01-01T16:30:20.784Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798821014498_0",
+      "title": "google / osv-scanner",
+      "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "url": "https://github.com/google/osv-scanner",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-01T16:30:14.498Z",
+      "likes": 12467,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《google / osv-scanner》的主要内容是：Vulnerability scanner written in Go which uses the data provided by https://osv。dev。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-01T16:30:20.792Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798821014499_1",
+      "title": "opa334 / TrollStore",
+      "summary": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple",
+      "url": "https://github.com/opa334/TrollStore",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-01T16:30:14.499Z",
+      "likes": 23148,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "objective-c"
+      ],
+      "ai_summary": "《opa334 / TrollStore》的主要内容是：Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-01T16:30:23.028Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798821014500_2",
+      "title": "hadolint / hadolint",
+      "summary": "Dockerfile linter, validate inline bash, written in Haskell",
+      "url": "https://github.com/hadolint/hadolint",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-01T16:30:14.500Z",
+      "likes": 12636,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "haskell"
+      ],
+      "ai_summary": "《hadolint / hadolint》的主要内容是：Dockerfile linter, validate inline bash, written in Haskell。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-01T16:30:23.032Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798821014501_3",
+      "title": "vlang / v",
+      "summary": "Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io",
+      "url": "https://github.com/vlang/v",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-01T16:30:14.501Z",
+      "likes": 38339,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "v"
+      ],
+      "ai_summary": "《vlang / v》的主要内容是：Simple, fast, safe, compiled language for developing maintainable software。Compiles itself in <1s with zero library dependencies。Supports automatic C => V translation。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-01T16:30:25.269Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798821014501_4",
+      "title": "apache / doris",
+      "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
+      "url": "https://github.com/apache/doris",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-01T16:30:14.501Z",
+      "likes": 16394,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "java"
+      ],
+      "ai_summary": "《apache / doris》的主要内容是：Apache Doris is a real-time analytics and hybrid search database for AI agents。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-01T16:30:25.268Z",
+      "summary_status": "success"
+    }
+  ]
+}
