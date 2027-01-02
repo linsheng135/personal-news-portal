@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "archived_at": "2027-01-02T15:13:06.754Z",
+    "date": "2027-01-02",
+    "items_count": 6,
+    "note": "每日历史存档"
+  },
+  "data": [
+    {
+      "id": "arxiv_1798902774239",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "arXiv.org",
+      "category": "ai",
+      "published_at": "2026-12-21T19:26:41.000Z",
+      "tags": [
+        "research",
+        "ai-papers",
+        "academic"
+      ],
+      "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
+      "summarized_at": "2027-01-02T15:13:02.266Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775608_0",
+      "title": "datahub-project / datahub",
+      "summary": "The Context Platform for your Data and AI Stack",
+      "url": "https://github.com/datahub-project/datahub",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.608Z",
+      "likes": 13283,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《datahub-project / datahub》的主要内容是：The Context Platform for your Data and AI Stack。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:02.267Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775609_1",
+      "title": "binwiederhier / ntfy",
+      "summary": "Send push notifications to your phone or desktop using PUT/POST",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.609Z",
+      "likes": 36882,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《binwiederhier / ntfy》的主要内容是：Send push notifications to your phone or desktop using PUT/POST。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:04.512Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775609_2",
+      "title": "paperswithbacktest / awesome-systematic-trading",
+      "summary": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.609Z",
+      "likes": 16911,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《paperswithbacktest / awesome-systematic-trading》的主要内容是：A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:04.503Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775610_3",
+      "title": "google / osv-scanner",
+      "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "url": "https://github.com/google/osv-scanner",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.610Z",
+      "likes": 12812,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《google / osv-scanner》的主要内容是：Vulnerability scanner written in Go which uses the data provided by https://osv。dev。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:06.750Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775610_4",
+      "title": "poteto / hiring-without-whiteboards",
+      "summary": "⭐️ Companies that don't have a broken hiring process",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.610Z",
+      "likes": 55189,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "javascript"
+      ],
+      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:06.753Z",
+      "summary_status": "success"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01T16:30:25.269Z",
+    "generated_at": "2027-01-02T15:13:06.753Z",
     "items_count": 10,
     "categories": [
       "ai"
@@ -12,7 +12,7 @@
   },
   "data": [
     {
-      "id": "arxiv_1798821012851",
+      "id": "arxiv_1798902774239",
       "title": "AI is giving people an extreme case of future shock",
       "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers...",
       "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -25,11 +25,11 @@
         "academic"
       ],
       "ai_summary": "《AI is giving people an extreme case of future shock》的主要内容是：Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son。While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-pers。（来源：arXiv.org）",
-      "summarized_at": "2027-01-01T16:30:16.312Z",
+      "summarized_at": "2027-01-02T15:12:57.791Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798821012851",
+      "id": "arxiv_1798902774239",
       "title": "See the data behind our investigation of deaths at the border",
       "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.  We believe this information c...",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
@@ -42,11 +42,11 @@
         "academic"
       ],
       "ai_summary": "《See the data behind our investigation of deaths at the border》的主要内容是：Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data。Now, MIT Technology Review is making that data accessible for others to analyze and build upon。We believe this information c。（来源：arXiv.org）",
-      "summarized_at": "2027-01-01T16:30:16.317Z",
+      "summarized_at": "2027-01-02T15:12:57.790Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798821012851",
+      "id": "arxiv_1798902774239",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
       "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.  Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen...",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
@@ -59,11 +59,11 @@
         "academic"
       ],
       "ai_summary": "《Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.》的主要内容是：After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office。The investigator on the phone walked Ramírez through the results of the autopsy。Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agen。（来源：arXiv.org）",
-      "summarized_at": "2027-01-01T16:30:18.553Z",
+      "summarized_at": "2027-01-02T15:13:00.031Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798821012851",
+      "id": "arxiv_1798902774239",
       "title": "AI in science: 5 existential questions, answered",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf...",
       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -76,11 +76,11 @@
         "academic"
       ],
       "ai_summary": "《AI in science: 5 existential questions, answered》的主要内容是：The first robot designed to perform scientific research all on its own was called Adam。Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts。Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam perf。（来源：arXiv.org）",
-      "summarized_at": "2027-01-01T16:30:18.554Z",
+      "summarized_at": "2027-01-02T15:13:00.031Z",
       "summary_status": "success"
     },
     {
-      "id": "arxiv_1798821012851",
+      "id": "arxiv_1798902774239",
       "title": "Why biologists sense an AI reckoning ahead",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated the...",
       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
@@ -93,18 +93,75 @@
         "academic"
       ],
       "ai_summary": "《Why biologists sense an AI reckoning ahead》的主要内容是：This story originally appeared in The Algorithm, our weekly newsletter on AI。To get stories like this in your inbox first, sign up here。Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases。（来源：arXiv.org）",
-      "summarized_at": "2027-01-01T16:30:20.784Z",
+      "summarized_at": "2027-01-02T15:13:02.266Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798821014498_0",
+      "id": "github_1798902775608_0",
+      "title": "datahub-project / datahub",
+      "summary": "The Context Platform for your Data and AI Stack",
+      "url": "https://github.com/datahub-project/datahub",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.608Z",
+      "likes": 13283,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《datahub-project / datahub》的主要内容是：The Context Platform for your Data and AI Stack。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:02.267Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775609_1",
+      "title": "binwiederhier / ntfy",
+      "summary": "Send push notifications to your phone or desktop using PUT/POST",
+      "url": "https://github.com/binwiederhier/ntfy",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.609Z",
+      "likes": 36882,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "go"
+      ],
+      "ai_summary": "《binwiederhier / ntfy》的主要内容是：Send push notifications to your phone or desktop using PUT/POST。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:04.512Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775609_2",
+      "title": "paperswithbacktest / awesome-systematic-trading",
+      "summary": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "source": "GitHub Trending",
+      "category": "ai",
+      "published_at": "2027-01-02T15:12:55.609Z",
+      "likes": 16911,
+      "tags": [
+        "github",
+        "open-source",
+        "trending",
+        "python"
+      ],
+      "ai_summary": "《paperswithbacktest / awesome-systematic-trading》的主要内容是：A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:04.503Z",
+      "summary_status": "success"
+    },
+    {
+      "id": "github_1798902775610_3",
       "title": "google / osv-scanner",
       "summary": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "url": "https://github.com/google/osv-scanner",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2027-01-01T16:30:14.498Z",
-      "likes": 12467,
+      "published_at": "2027-01-02T15:12:55.610Z",
+      "likes": 12812,
       "tags": [
         "github",
         "open-source",
@@ -112,83 +169,26 @@
         "go"
       ],
       "ai_summary": "《google / osv-scanner》的主要内容是：Vulnerability scanner written in Go which uses the data provided by https://osv。dev。（来源：GitHub Trending）",
-      "summarized_at": "2027-01-01T16:30:20.792Z",
+      "summarized_at": "2027-01-02T15:13:06.750Z",
       "summary_status": "success"
     },
     {
-      "id": "github_1798821014499_1",
-      "title": "opa334 / TrollStore",
-      "summary": "Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple",
-      "url": "https://github.com/opa334/TrollStore",
+      "id": "github_1798902775610_4",
+      "title": "poteto / hiring-without-whiteboards",
+      "summary": "⭐️ Companies that don't have a broken hiring process",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
       "source": "GitHub Trending",
       "category": "ai",
-      "published_at": "2027-01-01T16:30:14.499Z",
-      "likes": 23148,
+      "published_at": "2027-01-02T15:12:55.610Z",
+      "likes": 55189,
       "tags": [
         "github",
         "open-source",
         "trending",
-        "objective-c"
+        "javascript"
       ],
-      "ai_summary": "《opa334 / TrollStore》的主要内容是：Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers because it trolls Apple。（来源：GitHub Trending）",
-      "summarized_at": "2027-01-01T16:30:23.028Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798821014500_2",
-      "title": "hadolint / hadolint",
-      "summary": "Dockerfile linter, validate inline bash, written in Haskell",
-      "url": "https://github.com/hadolint/hadolint",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2027-01-01T16:30:14.500Z",
-      "likes": 12636,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "haskell"
-      ],
-      "ai_summary": "《hadolint / hadolint》的主要内容是：Dockerfile linter, validate inline bash, written in Haskell。（来源：GitHub Trending）",
-      "summarized_at": "2027-01-01T16:30:23.032Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798821014501_3",
-      "title": "vlang / v",
-      "summary": "Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io",
-      "url": "https://github.com/vlang/v",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2027-01-01T16:30:14.501Z",
-      "likes": 38339,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "v"
-      ],
-      "ai_summary": "《vlang / v》的主要内容是：Simple, fast, safe, compiled language for developing maintainable software。Compiles itself in <1s with zero library dependencies。Supports automatic C => V translation。（来源：GitHub Trending）",
-      "summarized_at": "2027-01-01T16:30:25.269Z",
-      "summary_status": "success"
-    },
-    {
-      "id": "github_1798821014501_4",
-      "title": "apache / doris",
-      "summary": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
-      "url": "https://github.com/apache/doris",
-      "source": "GitHub Trending",
-      "category": "ai",
-      "published_at": "2027-01-01T16:30:14.501Z",
-      "likes": 16394,
-      "tags": [
-        "github",
-        "open-source",
-        "trending",
-        "java"
-      ],
-      "ai_summary": "《apache / doris》的主要内容是：Apache Doris is a real-time analytics and hybrid search database for AI agents。（来源：GitHub Trending）",
-      "summarized_at": "2027-01-01T16:30:25.268Z",
+      "ai_summary": "《poteto / hiring-without-whiteboards》的主要内容是：⭐️ Companies that don't have a broken hiring process。（来源：GitHub Trending）",
+      "summarized_at": "2027-01-02T15:13:06.753Z",
       "summary_status": "success"
     }
   ]
